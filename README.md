@@ -19,9 +19,19 @@ The implementation also supports source-to-target structural traceability and va
 
 ## Experimental Evaluation
 
-The evaluation includes a seven-node baseline for topology-construction timing and a 54-node topology containing a NAT component, pfSense firewall, router, three Ethernet switches, and 48 client nodes.
+The experimental evaluation comprises two complementary activities.
 
-Independent structural verification compares the ArchiMate source model with the generated GNS3 project, including device identities and physical connectivity. Negative-input tests examine missing relationship endpoints, insufficient switch-port capacity, and unavailable GNS3 templates.
+The first is a seven-node reference case study used to compare manual and automated topology-construction time and to support predefined cybersecurity validation scenarios.
+
+The second is a multi-size automated topology-generation experiment involving five ArchiMate XML models containing 10, 25, 54, 100, and 150 network nodes, with 9, 24, 53, 99, and 149 physical connectivity relationships, respectively. Five generation runs were performed for each configuration, producing 25 independent GNS3 projects.
+
+Each execution generated timing and source-to-target traceability records. An independent verification procedure compared each generated GNS3 project with its originating ArchiMate model, examining node identities, physical-link correspondence, and interface allocation. All 25 projects passed structural verification.
+
+The measured mean topology-generation times were 75.15 s, 166.86 s, 350.96 s, 651.64 s, and 998.26 s for the five network sizes, respectively.
+
+The evaluation concerns automated topology generation and structural correspondence. It does not establish automatic device configuration, security-policy enforcement, or general scalability across arbitrary network architectures.
+
+Additional negative-input tests examine invalid connectivity endpoints, insufficient switch-port capacity, and unavailable GNS3 templates.
 
 ## Requirements
 
@@ -55,31 +65,56 @@ pip install -r requirements.txt
 
 ### 2. Generate a GNS3 topology
 
-Start the GNS3 server and ensure the required device templates are installed.
+Start the GNS3 server and ensure that the required device templates are available. The experiments were conducted using the GNS3 REST API at `http://localhost:3080`.
 
-Run the transformation script using the ArchiMate XML model:
+The V3 transformation implementation is provided in `src/A2G_V3.py`. The five experimental input models are located in `models/`.
 
-```bash
-python src/A2G_52_validated.py --xml "models/A2G-52 nodes(8).xml"
-```
-
-For a predeployment check without creating a GNS3 project:
+To validate a source model without creating a GNS3 project:
 
 ```bash
-python src/A2G_52_validated.py --xml "models/A2G-52 nodes(8).xml" --dry-run
+python src/A2G_V3.py --xml "models/JSS_V3_54_nodes.xml" --validate-only
 ```
 
-The default GNS3 server address is `http://localhost:3080`. Full topology generation requires locally available GNS3 templates and compatible device images.
+To generate the corresponding GNS3 topology:
+
+```bash
+python src/A2G_V3.py --xml "models/JSS_V3_54_nodes.xml" --project-base "JSS_V3_54"
+```
+
+For the other network sizes, replace the XML filename and project-base argument with the appropriate configuration: 10, 25, 100, or 150 nodes.
+
+Each execution creates a uniquely named GNS3 project and exports timing and source-to-target traceability reports.
+
+Run the generation command five times independently for each network size to reproduce the experimental measurement procedure. Keep the GNS3 server running and the virtual machines stopped during topology generation.
+
+The automated procedure creates network nodes and physical links; it does not install operating systems, boot virtual machines, or automatically configure IP addresses, routing protocols, or firewall policies.
 
 ### 3. Verify structural correspondence
 
-Use the independent verification script to compare the ArchiMate XML source with the generated GNS3 project definition.
+An independent Python verification script compares the original ArchiMate XML model with a generated GNS3 project definition.
+
+The verifier checks:
+
+- Expected and generated node identities.
+- Physical-link endpoint correspondence.
+- Missing or unexpected nodes and links.
+- Duplicate interface allocations and device-port capacity.
+
+The verification script is located at `validation/independent_topology_verifier.py`.
+
+For example, to verify a generated 54-node project, run:
 
 ```bash
-python validation/independent_topology_verifier.py "models/A2G-52 nodes(8).xml" "gns3/A2G_AutoGen_20260928_005801/A2G_AutoGen_20260928_005801.gns3" --out "results/verification_recheck.json"
+python validation/independent_topology_verifier.py "models/JSS_V3_54_nodes.xml" "gns3_projects/PROJECT_NAME/PROJECT_NAME.gns3" --out "results/verification_PROJECT_NAME.json"
 ```
 
-Refer to the script's supported command-line arguments and supply the paths to the ArchiMate XML and corresponding `.gns3` file.
+Replace `PROJECT_NAME` with the actual timestamped project name created during topology generation.
+
+A successful verification produces a JSON report containing `PASS` and the verified node and physical-link counts.
+
+The same procedure can be applied to all five network configurations. The experimental dataset contains verification reports for all 25 generation runs.
+
+These checks assess structural correspondence between the source model and generated topology. They do not verify IP addressing, routing configuration, firewall-policy enforcement, or cybersecurity behavior.
 
 ### 4. Execute negative-input tests
 
@@ -88,23 +123,49 @@ python validation/test_a2g_negative_inputs.py
 ```
 
 The tests cover nonexistent relationship endpoints, insufficient switch-port capacity, and unavailable device templates.
-
 ### 5. Review the experimental results
 
-The `results/` directory contains the independent structural-verification report and the negative-input test results in JSON format.
+The `results/` directory contains machine-readable evidence supporting the experimental evaluation, including the following types of reports:
 
-These tests assess source-model validity and structural topology correspondence. They do not establish correctness of runtime device configurations or security-policy enforcement.
+- **Timing reports (`*_timing.json`):** Record execution times for individual stages of the automated topology-generation process and the overall generation time.
+- **Traceability reports (`*_traceability.json`):** Record source-to-target identifiers linking eligible ArchiMate elements and physical relationships to their generated GNS3 nodes and links.
+- **Verification reports (`verification_*.json`):** Record the results of independent structural verification for each generated project.
+- **Negative-input test reports:** Document validation behavior when source models contain invalid relationships, insufficient switch-port capacity, or unavailable GNS3 templates.
+
+The V3 experimental dataset consists of 25 automated generation runs across five network sizes, with five runs per configuration. The evaluation generated 25 timing reports, 25 traceability reports, and 25 independent verification reports.
+
+All 25 generated GNS3 projects passed structural verification. The experimental results are summarized in the corresponding manuscript using mean execution times and sample standard deviations.
+
+Structural verification does not establish the correctness of runtime device configurations, routing behavior, firewall-policy enforcement, or cybersecurity-control effectiveness.
+
+Earlier experimental reports are retained separately for historical reference.
 
 ## Reproduction Limitations
 
-Reproduction of GNS3 topology generation depends on the locally installed device templates, virtual-machine images, and GNS3 environment. The updated parser's additional input-validation checks have been evaluated offline; full live GNS3 generation using the updated version remains to be confirmed.
+Reproduction of automated GNS3 topology generation requires a compatible GNS3 environment, the necessary device templates, and any associated virtual-machine images. The experimental implementation was evaluated using a locally running GNS3 server and predefined transformation mappings.
+
+The V3 transformation pipeline was executed successfully across five network configurations containing 10, 25, 54, 100, and 150 nodes, with five automated runs per configuration. All 25 generated projects passed independent structural verification. These results demonstrate successful topology generation and structural correspondence under the evaluated laboratory conditions.
+
+The experiments measure topology-generation time and verify network-node identities, physical-link correspondence, and interface allocation. They do not evaluate automatic operating-system installation, device startup, IP addressing, routing configuration, firewall-policy enforcement, or runtime cybersecurity behavior across the five network sizes.
+
+Reproduction results may depend on the local hardware, GNS3 server configuration, installed templates, and software versions. The evaluation is limited to a related family of network architectures and does not establish general performance across arbitrary topologies.
 
 ### Source-to-Target Traceability
 
-The `src/A2G_52_Traceability.py` implementation extends the transformation pipeline with automatic source-to-target identifier recording. During GNS3 project generation, it captures ArchiMate element identifiers and their corresponding GNS3 node identifiers, together with ArchiMate relationship identifiers and generated GNS3 link identifiers.
+The V3 transformation implementation (`src/A2G_V3.py`) generates source-to-target structural traceability records during GNS3 topology creation.
 
-The `results/A2G_AutoGen_20261029_065105_traceability.json` file contains the recorded mappings for the 54-node experiment, including 54 node records and 53 physical-link records.
+For every successfully generated network node, the traceability report records the corresponding ArchiMate element identifier and GNS3 node identifier. For every successfully created physical link, it records the original ArchiMate relationship identifier and the corresponding GNS3 link identifier, together with the associated endpoint information.
 
-The traceability artifact was generated on 29 October 2026. It belongs to a separate GNS3 generation run from the previously published structural verification report. The two reports should not be interpreted as outputs of the same project instance.
+Each experimental run exports a JSON traceability report to the `results/` directory. The 25-run V3 evaluation therefore produced 25 traceability reports covering network configurations with 10, 25, 54, 100, and 150 nodes.
 
-The corresponding generated GNS3 project definition is available at `gns3/A2G_AutoGen_20261029_065105.gns3`. The traceability report and this project belong to the same generation run. The recorded GNS3 identifiers were checked against the saved project definition, confirming correspondence for all 54 nodes and 53 physical links, including link endpoints. This verification concerns structural identifier correspondence and does not establish device-configuration or runtime security-policy fidelity.
+The reports support examination of structural correspondence between the source ArchiMate models and generated GNS3 projects. Independent structural verification was also performed on the 25 project definitions using a separate verification script.
+
+**Scope limitation:** The traceability mechanism records node and physical-link mappings. It does not provide automatic traceability of security requirements to runtime behavior, device configuration, firewall-policy enforcement, or bidirectional synchronization between ArchiMate and GNS3.
+
+#### Earlier Traceability Experiment
+
+An earlier implementation, `src/A2G_52_Traceability.py`, introduced source-to-target identifier recording for the 54-node model.
+
+The associated traceability report, `results/A2G_AutoGen_20261029_065105_traceability.json`, contains 54 node mappings and 53 physical-link mappings. It was generated on 29 October 2026 and belongs to a separate GNS3 project instance from the previously published structural-verification report.
+
+These earlier artifacts are retained as historical implementation evidence and are separate from the V3 multi-size evaluation.
