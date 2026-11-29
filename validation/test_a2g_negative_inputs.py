@@ -10,11 +10,11 @@ import types
 import xml.etree.ElementTree as ET
 
 sys.modules.setdefault('gns3fy', types.SimpleNamespace(Gns3Connector=object))
-module_path = Path(__file__).with_name('A2G_52_validated.py')
+module_path = Path(__file__).resolve().parent.parent / 'src' / 'A2G_52_validated.py'
 spec = importlib.util.spec_from_file_location('a2g_validated', module_path)
 a2g = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(a2g)
-xml_path = Path(__file__).with_name('A2G-52 nodes(8).xml')
+xml_path = Path(__file__).resolve().parent.parent / 'models' / 'A2G-52 nodes.xml'
 original = xml_path.read_text(encoding='utf-8-sig')
 NS = {'ar': 'http://www.opengroup.org/xsd/archimate/3.0/'}
 XSI = '{http://www.w3.org/2001/XMLSchema-instance}type'
