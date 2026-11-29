@@ -1,0 +1,1701 @@
+{
+  "schema_version": "1.0",
+  "source_xml": "JSS_V3_XML_Models/JSS_V3_100_nodes.xml",
+  "project_id": "1192c3c7-48f4-4239-b76d-4c9af8c10fe2",
+  "project_name": "JSS_V3_100_20261124_224550",
+  "generated_at": "2026-11-24T22:45:54.148846+02:00",
+  "nodes": [
+    {
+      "archimate_element_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_name": "Router",
+      "gns3_node_id": "67664af5-8f3e-40ff-aab3-21a54d02d10f",
+      "gns3_name": "Router",
+      "gns3_node_type": "dynamips"
+    },
+    {
+      "archimate_element_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_name": "Switch 2",
+      "gns3_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_name": "Switch2",
+      "gns3_node_type": "ethernet_switch"
+    },
+    {
+      "archimate_element_id": "id-bdb9d039ad604965a269e1bf9bafb96a",
+      "archimate_name": "PC 18",
+      "gns3_node_id": "5313f78e-d815-43d2-b060-569b614b7f3e",
+      "gns3_name": "PC18",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-5d428a3c9080406eac4c11d1d91efba9",
+      "archimate_name": "PC 19",
+      "gns3_node_id": "3fb73c0f-95b5-42d6-a3b7-90b5ae470fe0",
+      "gns3_name": "PC19",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-749327f59e504f8e8e7a302d43bf580e",
+      "archimate_name": "PC 17",
+      "gns3_node_id": "32d31b42-ae22-40b0-b3da-ddf8d7f61d15",
+      "gns3_name": "PC17",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-c3e0076cf9974981ac7310bc18d7b5cd",
+      "archimate_name": "NAT / Cloud",
+      "gns3_node_id": "ccfc58f1-9d47-4532-aff3-0827be574b9b",
+      "gns3_name": "NAT/Cloud",
+      "gns3_node_type": "nat"
+    },
+    {
+      "archimate_element_id": "id-bfa3d573a29b4a11a4899b1daf32e146",
+      "archimate_name": "Firewall (pfSense)",
+      "gns3_node_id": "364b28c7-3c99-41ba-a9c6-66ab6cfae858",
+      "gns3_name": "Firewall(pfSense)",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-8ac96c2559dc450d8211dae327b0c603",
+      "archimate_name": "PC 20",
+      "gns3_node_id": "bef2a5b6-544e-41b1-b851-026bacbae2de",
+      "gns3_name": "PC20",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-449c06ee50674c20830e7fa51e90443c",
+      "archimate_name": "PC 21",
+      "gns3_node_id": "b43d0684-27bb-487e-af86-b8b29f3feb83",
+      "gns3_name": "PC21",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-14f8e766631f4e7488e6843a40702f3f",
+      "archimate_name": "PC 26",
+      "gns3_node_id": "990caf43-b9d4-4785-b007-011426ade3ef",
+      "gns3_name": "PC26",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-9f83b405d8ef48ad84f14ff2b071d97f",
+      "archimate_name": "PC 27",
+      "gns3_node_id": "81c6053d-0aa6-4a11-a219-49dc5413692c",
+      "gns3_name": "PC27",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-215e7c01c9d14adb9a3f89bfee048f89",
+      "archimate_name": "PC 28",
+      "gns3_node_id": "9057476b-183e-4092-84bb-57955b7f6e9c",
+      "gns3_name": "PC28",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-253adde349d7413fa6621fd7eb2f881f",
+      "archimate_name": "PC 30",
+      "gns3_node_id": "3bb3d8d9-5e34-4c1a-bad5-29cd408a7fb7",
+      "gns3_name": "PC30",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-6b4cbf49176d41b6bc90aadb8ed62eb0",
+      "archimate_name": "PC 24",
+      "gns3_node_id": "10d0c918-afc3-4ac6-982b-708ca199d0b8",
+      "gns3_name": "PC24",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-60561a211ec54afba13878e97ad7b8ae",
+      "archimate_name": "PC 32",
+      "gns3_node_id": "4b22f88f-0181-4dc9-9d36-2cf6d734e70a",
+      "gns3_name": "PC32",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-45af1f4a1c5349cab4b20f85499c82b9",
+      "archimate_name": "PC 25",
+      "gns3_node_id": "1fb52a94-74bd-432a-9799-2109eaff2e39",
+      "gns3_name": "PC25",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-e420fe2eeb0c46be8ccace40312315ab",
+      "archimate_name": "PC 29",
+      "gns3_node_id": "309ba0e8-27d3-4282-bb9f-c7877497a8f9",
+      "gns3_name": "PC29",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-4f03a0fb67584cad999662ad7a956e29",
+      "archimate_name": "PC 31",
+      "gns3_node_id": "950eb047-6e99-45e4-a9ac-2c2b97e769ae",
+      "gns3_name": "PC31",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-cbc35a73662a495baefac62e7b260245",
+      "archimate_name": "PC 22",
+      "gns3_node_id": "029829c4-488e-48b6-9c56-3aa6aefce1a9",
+      "gns3_name": "PC22",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-ea3a9ca0866642b9a501deb4bdf89311",
+      "archimate_name": "PC 23",
+      "gns3_node_id": "b3c07388-fd20-40e6-91b8-e5e3baeaf1ba",
+      "gns3_name": "PC23",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-98ce2814b95044649b0c8f61e848932c",
+      "archimate_name": "PC 03",
+      "gns3_node_id": "a6ef24c9-9df7-4ab5-87de-8cb44ec1f939",
+      "gns3_name": "PC03",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-9ff3a08f4f774f05944ed0ff3ddfc63c",
+      "archimate_name": "PC 02",
+      "gns3_node_id": "64eb30c1-2773-4953-85b3-08b041508e48",
+      "gns3_name": "PC02",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-6f5aebc1ebfb46da8879b55f6e1db8a3",
+      "archimate_name": "PC 01",
+      "gns3_node_id": "67869e93-b3e4-43a8-a3b6-a492b6877c66",
+      "gns3_name": "PC01",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-931b15b8c71249ef820f85f0e9c1a3f8",
+      "archimate_name": "PC 04",
+      "gns3_node_id": "845bbcf5-aea1-4e51-9326-92e6280b40a6",
+      "gns3_name": "PC04",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_name": "Switch 1",
+      "gns3_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_name": "Switch1",
+      "gns3_node_type": "ethernet_switch"
+    },
+    {
+      "archimate_element_id": "id-17a6b29d3d164496a62ebea46a850dd8",
+      "archimate_name": "PC 08",
+      "gns3_node_id": "81e969fa-6483-42f0-b3f7-e8a3d76a159b",
+      "gns3_name": "PC08",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-148f49ddcc0c4fa081962630b1bf30df",
+      "archimate_name": "PC 07",
+      "gns3_node_id": "3cdfd23a-fbe0-49d2-b704-d304d6ec48c3",
+      "gns3_name": "PC07",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-b979c436d63841de94b0cf5c786fd5ef",
+      "archimate_name": "PC 06",
+      "gns3_node_id": "55afba3a-d884-43a3-bfb5-be21fadcfb63",
+      "gns3_name": "PC06",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-5fbb8376778744289f3ad1bc7be83254",
+      "archimate_name": "PC 05",
+      "gns3_node_id": "d0900a74-dd6e-499a-a906-3424fb99324d",
+      "gns3_name": "PC05",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-f9245796041b44818d98839bb0feda85",
+      "archimate_name": "PC 09",
+      "gns3_node_id": "42950885-02ff-42c0-8866-27ff681da157",
+      "gns3_name": "PC09",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-ac7b2a18df364984ab62a0f8a654e316",
+      "archimate_name": "PC 10",
+      "gns3_node_id": "d8a95317-f6cb-45d4-88ac-9ffbf869cbfa",
+      "gns3_name": "PC10",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-f6d7ff394e5b43fe89685d0cf6b1d640",
+      "archimate_name": "PC 11",
+      "gns3_node_id": "6d88c77c-a6c6-4a83-a41b-0b5101f6ed81",
+      "gns3_name": "PC11",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-a7562315453149d091a24f8267786cce",
+      "archimate_name": "PC 12",
+      "gns3_node_id": "1e2b0b4d-5eb5-4453-a9fa-5bdb007b01f5",
+      "gns3_name": "PC12",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-464ecbec9ecc40fc9eb62c4faff2e81a",
+      "archimate_name": "PC 13",
+      "gns3_node_id": "23c77976-c316-47ef-9913-d10762104428",
+      "gns3_name": "PC13",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-db13067c5ab248898aeb95326e64821d",
+      "archimate_name": "PC 14",
+      "gns3_node_id": "f70e3f94-880d-4de6-ae61-32e96a3ed9cc",
+      "gns3_name": "PC14",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-566a056340a040daaee39e47360038b3",
+      "archimate_name": "PC 15",
+      "gns3_node_id": "0b2af75e-9f70-4309-8ee4-15fa25e0f178",
+      "gns3_name": "PC15",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-11d723626b794bcc9670914a67b8f1f4",
+      "archimate_name": "PC 16",
+      "gns3_node_id": "1bc5e285-aede-4497-8caf-10979a1dc18c",
+      "gns3_name": "PC16",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-4fdfb13643c8489b9df203a78905d1ee",
+      "archimate_name": "PC 35",
+      "gns3_node_id": "ae23e5f2-3171-4c0a-9b8c-a4d36abe8fe3",
+      "gns3_name": "PC35",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-1ee943e18a7e4ce18ed1df6dd56391c5",
+      "archimate_name": "PC 34",
+      "gns3_node_id": "77cba0f4-5860-4cff-91f7-14bea702c7bb",
+      "gns3_name": "PC34",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-60bc90dd48434623a384c56164bd7cea",
+      "archimate_name": "PC 33",
+      "gns3_node_id": "9a14ed7d-e774-4b66-88a0-c2ac24ee3dda",
+      "gns3_name": "PC33",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-e99654ed6a0c42da8256f96262958946",
+      "archimate_name": "PC 36",
+      "gns3_node_id": "f7c1e15d-c332-4d54-a50a-2a9aff0e2663",
+      "gns3_name": "PC36",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_name": "Switch 3",
+      "gns3_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_name": "Switch3",
+      "gns3_node_type": "ethernet_switch"
+    },
+    {
+      "archimate_element_id": "id-d41ed79b69fc48b5a0bd1c205ece30ee",
+      "archimate_name": "PC 40",
+      "gns3_node_id": "57afc534-fd98-4a25-abbe-c5c032d1598f",
+      "gns3_name": "PC40",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-cee57af759cc404b931972b239d54715",
+      "archimate_name": "PC 39",
+      "gns3_node_id": "8741f14e-7379-410b-9721-d132494df517",
+      "gns3_name": "PC39",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-697dd789c78b4d3db52def595e0c3bd3",
+      "archimate_name": "PC 38",
+      "gns3_node_id": "574bf047-0756-4f18-8c04-f29ebf4a6b42",
+      "gns3_name": "PC38",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-23c090f2acee42b18d74e42dd51b9b7d",
+      "archimate_name": "PC 37",
+      "gns3_node_id": "555408c6-4108-4b1c-8763-5a5e6b5635ed",
+      "gns3_name": "PC37",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-4d289a2591ab40eeae4cbc3626a52009",
+      "archimate_name": "PC 41",
+      "gns3_node_id": "f2ddd7b1-cb62-4405-8904-74ce34eb073a",
+      "gns3_name": "PC41",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-68b7e5d4fcce44ab8a37d64d9051a679",
+      "archimate_name": "PC 42",
+      "gns3_node_id": "9f543d89-1c35-4caf-9f19-79711beab03a",
+      "gns3_name": "PC42",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-57efffcd697445fe8ab9c87577dad5d0",
+      "archimate_name": "PC 43",
+      "gns3_node_id": "d647ea8b-f1d0-49c0-a0e6-f684cef3962f",
+      "gns3_name": "PC43",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-4d0ede2356014f128d485ce6ce22ad4e",
+      "archimate_name": "PC 44",
+      "gns3_node_id": "15b593c4-74bf-4e21-9e60-9c311f16de04",
+      "gns3_name": "PC44",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-c24e904ba30f4932b03cf6f069449ccf",
+      "archimate_name": "PC 45",
+      "gns3_node_id": "60faaab6-f04a-4a05-8ed9-f451a563149d",
+      "gns3_name": "PC45",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-78b7c03ef1b1429e84d386fd318d3e1c",
+      "archimate_name": "PC 46",
+      "gns3_node_id": "5295e981-51d9-4a9b-9ae9-0b8e5a51051f",
+      "gns3_name": "PC46",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-4ba60edf7d8843019c593624c64095a0",
+      "archimate_name": "PC 47",
+      "gns3_node_id": "75b2f1bd-ae5b-4519-abb2-c66419884b63",
+      "gns3_name": "PC47",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-97f618dbe661496093409e117002f57a",
+      "archimate_name": "PC 48",
+      "gns3_node_id": "6fed5d47-55b0-4eec-9c98-90c922b40d3a",
+      "gns3_name": "PC48",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-6b0ee2443068440d850b82c1a90a3727",
+      "archimate_name": "PC 49",
+      "gns3_node_id": "e53c8a93-74e5-4e54-a0b8-c6065fd503ad",
+      "gns3_name": "PC49",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-8cc14e6f28704f20b3bc6a3ddcc4578a",
+      "archimate_name": "PC 50",
+      "gns3_node_id": "b6d87ac4-2308-47d9-a9bc-56581765db57",
+      "gns3_name": "PC50",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-c9d7b35de50941e785ff55e2fc988f5b",
+      "archimate_name": "PC 51",
+      "gns3_node_id": "60348751-bd5f-4670-910f-a8b637be8022",
+      "gns3_name": "PC51",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-267091ec1e3744698a43e9a60eeb5dc9",
+      "archimate_name": "PC 52",
+      "gns3_node_id": "b21831fd-d18e-4ee9-aa27-0850c3df0223",
+      "gns3_name": "PC52",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-b99a8b3ee4614a859de09d13a104e4b4",
+      "archimate_name": "PC 53",
+      "gns3_node_id": "3a82cdb9-f519-4ace-a8f1-dd783290721a",
+      "gns3_name": "PC53",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-f5273e831f4f4a5886d17479640b3e1a",
+      "archimate_name": "PC 54",
+      "gns3_node_id": "67f183e0-aa8b-45c9-86f4-64bb41ca2e7c",
+      "gns3_name": "PC54",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-fdbef72baeec4d8c8f6fe679ceebb2de",
+      "archimate_name": "PC 55",
+      "gns3_node_id": "d7a9250f-87a4-4db0-8d43-95c0b6df7f3b",
+      "gns3_name": "PC55",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-31ed18e2620249e8b84f7a834c68a301",
+      "archimate_name": "PC 56",
+      "gns3_node_id": "f8f4d8e0-612b-44c4-8476-7d88ce5afc7f",
+      "gns3_name": "PC56",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-f48b4b766ee64056b696734b22da884b",
+      "archimate_name": "PC 57",
+      "gns3_node_id": "1a7b60fb-91f9-4869-8557-7d6f149e56d0",
+      "gns3_name": "PC57",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-bd99ba79a85b4ee399ccb28f5a03a7f6",
+      "archimate_name": "PC 58",
+      "gns3_node_id": "fd387a57-e702-430b-9ff5-de28e85d7fe5",
+      "gns3_name": "PC58",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-97182e127ff04124a628b8bca52fa30a",
+      "archimate_name": "PC 59",
+      "gns3_node_id": "42ff039a-126a-48ef-aeea-8a2ea854000e",
+      "gns3_name": "PC59",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-84134c6224ad435396e7ad006d98a129",
+      "archimate_name": "PC 60",
+      "gns3_node_id": "c23f4384-22d4-42b6-988f-b45479c841c1",
+      "gns3_name": "PC60",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-9079507ba20340b3ad9816bfefe53472",
+      "archimate_name": "PC 61",
+      "gns3_node_id": "43c7f147-6fd5-4929-8803-f1e1df6610c5",
+      "gns3_name": "PC61",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-873d2c9736604c7892eb298bbe68b2fc",
+      "archimate_name": "PC 62",
+      "gns3_node_id": "e900f72d-ae9e-43d1-837f-886cff9abb6d",
+      "gns3_name": "PC62",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-dc86956b74ae464d84e97d7c197861e3",
+      "archimate_name": "PC 63",
+      "gns3_node_id": "7ce071ea-3f8b-492c-8764-a4c2b58dff49",
+      "gns3_name": "PC63",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-323642f0e55d4b2e9745625654c88f8d",
+      "archimate_name": "PC 64",
+      "gns3_node_id": "a48d0ac1-239a-4a94-b4f1-464f77cdcc32",
+      "gns3_name": "PC64",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-999b250d242e4881b5c94e2747a49c26",
+      "archimate_name": "PC 65",
+      "gns3_node_id": "a2601009-935a-476c-aaf0-be6e77fa60e0",
+      "gns3_name": "PC65",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-cda819e402f446eb83751fc617858c53",
+      "archimate_name": "PC 66",
+      "gns3_node_id": "26331a69-6c54-4fd3-b2b2-e816224dc137",
+      "gns3_name": "PC66",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-6c52f15a765f4547b76282f42ccf98fa",
+      "archimate_name": "PC 67",
+      "gns3_node_id": "ca062811-9dbf-47ad-baa9-0c5e6552997f",
+      "gns3_name": "PC67",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-a559a2ec080f48719d0620248b951bc3",
+      "archimate_name": "PC 68",
+      "gns3_node_id": "3092a3b7-bd6a-4cc2-9b4d-535eb64dcbfb",
+      "gns3_name": "PC68",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-453cdd10e1884314878d7ac634015bb7",
+      "archimate_name": "PC 69",
+      "gns3_node_id": "8aab2be0-fd37-4f25-bc5c-52c84d569591",
+      "gns3_name": "PC69",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-47e341f75196455fa51f8956b218ac2e",
+      "archimate_name": "PC 70",
+      "gns3_node_id": "efdc4cbd-92b7-4d16-8620-c0ba53a714d2",
+      "gns3_name": "PC70",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-379199744e80411dbb4ef2661457adae",
+      "archimate_name": "PC 71",
+      "gns3_node_id": "abf2ccf6-f96e-4fa9-ae76-cbbd210ed6fd",
+      "gns3_name": "PC71",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-9e7b285102074c2e9dcc4504d422c7a3",
+      "archimate_name": "PC 72",
+      "gns3_node_id": "214dd3a8-8e39-4bf6-be2d-51413f273b9b",
+      "gns3_name": "PC72",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-90ec691347ed47cf8269fb28d2b85ac6",
+      "archimate_name": "PC 73",
+      "gns3_node_id": "a707fe11-f020-4859-8089-99ab55028044",
+      "gns3_name": "PC73",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-2703dfe764a04810b127b68d5a4cae1d",
+      "archimate_name": "PC 74",
+      "gns3_node_id": "bfbb6ec0-9f4a-445e-b0a7-fe76a39062d2",
+      "gns3_name": "PC74",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-06fc805dec56497e8039be420f19e404",
+      "archimate_name": "PC 75",
+      "gns3_node_id": "835916a8-8764-49ab-b521-4f6acfe357fe",
+      "gns3_name": "PC75",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-4d8ce6e8344f48f79be9a5b178cb833e",
+      "archimate_name": "PC 76",
+      "gns3_node_id": "18af16e5-4ce5-4311-93f2-d53b7e32fd5c",
+      "gns3_name": "PC76",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-2199bf6e372549e3880074289ef495e7",
+      "archimate_name": "PC 77",
+      "gns3_node_id": "6233969b-dd0c-411f-a1f6-72fe153b5696",
+      "gns3_name": "PC77",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-d44affd1456f43b7a59ce552ace614d6",
+      "archimate_name": "PC 78",
+      "gns3_node_id": "519309f4-f3ee-4a14-a1cd-4f81f7d16c9b",
+      "gns3_name": "PC78",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-82083c72b16e45c2bb679cba4e57e3d1",
+      "archimate_name": "PC 79",
+      "gns3_node_id": "e25a8f62-6788-4fa1-a46e-cb4956da77f6",
+      "gns3_name": "PC79",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-f7a8d94e81cb41f887177b57bfb5cbef",
+      "archimate_name": "PC 80",
+      "gns3_node_id": "3cc5d1c1-dbad-4d89-a268-6dc55e5d0217",
+      "gns3_name": "PC80",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-e6056e4799b64677a3ad1f8c07e93eec",
+      "archimate_name": "PC 81",
+      "gns3_node_id": "160e1cf8-7587-453f-9301-605f4c0f54b3",
+      "gns3_name": "PC81",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-209ac9bc1a124d2a9e5bca19d06b4fc2",
+      "archimate_name": "PC 82",
+      "gns3_node_id": "16495ef9-2bbc-4e51-8c97-b3fb7ea67043",
+      "gns3_name": "PC82",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-cacf119baf5445faa708a418a5033649",
+      "archimate_name": "PC 83",
+      "gns3_node_id": "e0a9d6c4-0339-4518-baa5-72973fdb89ad",
+      "gns3_name": "PC83",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-21bdc6d1d2544d788080996703037752",
+      "archimate_name": "PC 84",
+      "gns3_node_id": "5fc2348c-8cb3-4c5e-a6f6-024d9b3af233",
+      "gns3_name": "PC84",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-cd368883c13e43f3beba4bbf09510a5e",
+      "archimate_name": "PC 85",
+      "gns3_node_id": "2deaf7ad-970a-4634-9221-6fe3f16c0e68",
+      "gns3_name": "PC85",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-194613d654184488be1d2050ac762693",
+      "archimate_name": "PC 86",
+      "gns3_node_id": "1781e1b4-0c55-4d44-82ec-6f0e99101b20",
+      "gns3_name": "PC86",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-095e906177ff47349a97f521e42a363a",
+      "archimate_name": "PC 87",
+      "gns3_node_id": "83202ea4-279b-4f5c-aa91-0eda9ac693c9",
+      "gns3_name": "PC87",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-7d094be7290b4152873297fa7750b406",
+      "archimate_name": "PC 88",
+      "gns3_node_id": "fd57885a-26d1-4001-af0c-6e42bdf59b4c",
+      "gns3_name": "PC88",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-6ed4e212acb8476795d960936e12f334",
+      "archimate_name": "PC 89",
+      "gns3_node_id": "539fb4c4-7d98-49a3-b555-3a9b43088804",
+      "gns3_name": "PC89",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-c31cefd5305d43d9a56d2ef60a4a41af",
+      "archimate_name": "PC 90",
+      "gns3_node_id": "15c22b88-6b80-4715-a640-5953219aee44",
+      "gns3_name": "PC90",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-7e578d04ed9b4611b839d2a5dc861b26",
+      "archimate_name": "PC 91",
+      "gns3_node_id": "b95f0c28-20ac-4598-be75-9678f230b99e",
+      "gns3_name": "PC91",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-3cd2192a9f5240b880e4a11d57ca4ddd",
+      "archimate_name": "PC 92",
+      "gns3_node_id": "7787699b-125c-4e15-9d9d-3e80b63d9d1c",
+      "gns3_name": "PC92",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-bf201c28fdb24f1e89d09cfa2e0b396d",
+      "archimate_name": "PC 93",
+      "gns3_node_id": "a7479ff0-1414-4755-a2b9-bdcf0d9a463d",
+      "gns3_name": "PC93",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-f5f7a8779f084cdf992415e39050b644",
+      "archimate_name": "PC 94",
+      "gns3_node_id": "a5ae2f94-12ec-4856-a590-5b94f7f159ac",
+      "gns3_name": "PC94",
+      "gns3_node_type": "qemu"
+    }
+  ],
+  "links": [
+    {
+      "archimate_relationship_id": "id-5cf47953c8df441eb1b4566c7c7732e2",
+      "archimate_source_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_target_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_source_name": "Router",
+      "archimate_target_name": "Switch 2",
+      "gns3_link_id": "d2316099-6628-4c14-84b7-5477e406781f",
+      "gns3_source_node_id": "67664af5-8f3e-40ff-aab3-21a54d02d10f",
+      "gns3_target_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb"
+    },
+    {
+      "archimate_relationship_id": "id-2928ada901504bb3bf074decc1d28b6d",
+      "archimate_source_id": "id-c3e0076cf9974981ac7310bc18d7b5cd",
+      "archimate_target_id": "id-bfa3d573a29b4a11a4899b1daf32e146",
+      "archimate_source_name": "NAT / Cloud",
+      "archimate_target_name": "Firewall (pfSense)",
+      "gns3_link_id": "34f2b832-ff79-4571-90bd-c14bcc5ab98d",
+      "gns3_source_node_id": "ccfc58f1-9d47-4532-aff3-0827be574b9b",
+      "gns3_target_node_id": "364b28c7-3c99-41ba-a9c6-66ab6cfae858"
+    },
+    {
+      "archimate_relationship_id": "id-6b16bcd02a6a4db0b9edcf9724266870",
+      "archimate_source_id": "id-bfa3d573a29b4a11a4899b1daf32e146",
+      "archimate_target_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_source_name": "Firewall (pfSense)",
+      "archimate_target_name": "Router",
+      "gns3_link_id": "cc3fa798-9294-45f6-b509-963ebf79976c",
+      "gns3_source_node_id": "364b28c7-3c99-41ba-a9c6-66ab6cfae858",
+      "gns3_target_node_id": "67664af5-8f3e-40ff-aab3-21a54d02d10f"
+    },
+    {
+      "archimate_relationship_id": "id-fed6518316c246a9bdcec6e9a1981336",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-253adde349d7413fa6621fd7eb2f881f",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 30",
+      "gns3_link_id": "d95be8bc-8741-44bc-8408-fe929c920597",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "3bb3d8d9-5e34-4c1a-bad5-29cd408a7fb7"
+    },
+    {
+      "archimate_relationship_id": "id-8d811b54c53b497cad270ca76cb5d8d8",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-e420fe2eeb0c46be8ccace40312315ab",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 29",
+      "gns3_link_id": "21210cfe-2dcd-4072-9da0-b002b449ddcc",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "309ba0e8-27d3-4282-bb9f-c7877497a8f9"
+    },
+    {
+      "archimate_relationship_id": "id-a7c41ce4687b42b5baab994631471e4a",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-215e7c01c9d14adb9a3f89bfee048f89",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 28",
+      "gns3_link_id": "22ce9c50-e51a-4e92-b6a0-753813937d91",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "9057476b-183e-4092-84bb-57955b7f6e9c"
+    },
+    {
+      "archimate_relationship_id": "id-f52b04293a4843908c3602734cf67889",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-9f83b405d8ef48ad84f14ff2b071d97f",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 27",
+      "gns3_link_id": "fed2cab1-19c3-4a13-b3ba-1f6d1904f405",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "81c6053d-0aa6-4a11-a219-49dc5413692c"
+    },
+    {
+      "archimate_relationship_id": "id-d12ca2e5714344fb88c2dfcbbc01101c",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-14f8e766631f4e7488e6843a40702f3f",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 26",
+      "gns3_link_id": "a2e60442-7948-4e18-8cb7-6adb7185a4fe",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "990caf43-b9d4-4785-b007-011426ade3ef"
+    },
+    {
+      "archimate_relationship_id": "id-c2d8df6791c14cd495b17a9bdbc3adc6",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-60561a211ec54afba13878e97ad7b8ae",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 32",
+      "gns3_link_id": "a55accc5-0014-4fe1-9848-5ea656ddf87a",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "4b22f88f-0181-4dc9-9d36-2cf6d734e70a"
+    },
+    {
+      "archimate_relationship_id": "id-b05c66aaa69245cbadc3cc2cc616a7d3",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-4f03a0fb67584cad999662ad7a956e29",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 31",
+      "gns3_link_id": "c0939b58-a9ec-48e1-a6d5-ef49ca2286f9",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "950eb047-6e99-45e4-a9ac-2c2b97e769ae"
+    },
+    {
+      "archimate_relationship_id": "id-6bed251f2f464c1e987b1b92dc7658ec",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-8ac96c2559dc450d8211dae327b0c603",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 20",
+      "gns3_link_id": "de10746a-a864-4d14-b4be-22f7dff89cd8",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "bef2a5b6-544e-41b1-b851-026bacbae2de"
+    },
+    {
+      "archimate_relationship_id": "id-32966cf6517b43b5bbef44eb58b7c156",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-449c06ee50674c20830e7fa51e90443c",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 21",
+      "gns3_link_id": "b2641149-6892-41c2-9e51-44218bc72a27",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "b43d0684-27bb-487e-af86-b8b29f3feb83"
+    },
+    {
+      "archimate_relationship_id": "id-779d46523cbb47b2be64208562bd120b",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-ea3a9ca0866642b9a501deb4bdf89311",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 23",
+      "gns3_link_id": "c7df21e9-b92e-484f-a7fc-e7e4906e2b2a",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "b3c07388-fd20-40e6-91b8-e5e3baeaf1ba"
+    },
+    {
+      "archimate_relationship_id": "id-70bcef80be6b41e9b1a4831a25cb2f4a",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-45af1f4a1c5349cab4b20f85499c82b9",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 25",
+      "gns3_link_id": "1a9f19e4-f20b-4fb8-b37a-23b8b686ddd8",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "1fb52a94-74bd-432a-9799-2109eaff2e39"
+    },
+    {
+      "archimate_relationship_id": "id-8cb0242755184940aface5e6027142be",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-6b4cbf49176d41b6bc90aadb8ed62eb0",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 24",
+      "gns3_link_id": "283a919f-b9a8-4d0f-994a-60dfcb6515ef",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "10d0c918-afc3-4ac6-982b-708ca199d0b8"
+    },
+    {
+      "archimate_relationship_id": "id-024997410e0d4cf484b8aab524d276ca",
+      "archimate_source_id": "id-5d428a3c9080406eac4c11d1d91efba9",
+      "archimate_target_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_source_name": "PC 19",
+      "archimate_target_name": "Switch 2",
+      "gns3_link_id": "97c35cfd-6fdd-4db2-b9e1-a7e2c8d1a425",
+      "gns3_source_node_id": "3fb73c0f-95b5-42d6-a3b7-90b5ae470fe0",
+      "gns3_target_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb"
+    },
+    {
+      "archimate_relationship_id": "id-e6e5d3c8bb364577ad7d7a55c0f9c9eb",
+      "archimate_source_id": "id-bdb9d039ad604965a269e1bf9bafb96a",
+      "archimate_target_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_source_name": "PC 18",
+      "archimate_target_name": "Switch 2",
+      "gns3_link_id": "34ce9a8a-c77e-4b12-868c-e90e7a608073",
+      "gns3_source_node_id": "5313f78e-d815-43d2-b060-569b614b7f3e",
+      "gns3_target_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb"
+    },
+    {
+      "archimate_relationship_id": "id-c31d904496804380b78617c316d0b2f4",
+      "archimate_source_id": "id-749327f59e504f8e8e7a302d43bf580e",
+      "archimate_target_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_source_name": "PC 17",
+      "archimate_target_name": "Switch 2",
+      "gns3_link_id": "ccf92e7b-b4e2-4b84-8e6a-8ccde7756d13",
+      "gns3_source_node_id": "32d31b42-ae22-40b0-b3da-ddf8d7f61d15",
+      "gns3_target_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb"
+    },
+    {
+      "archimate_relationship_id": "id-e4a528c9d45149c8aacb7aa82400c2b6",
+      "archimate_source_id": "id-cbc35a73662a495baefac62e7b260245",
+      "archimate_target_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_source_name": "PC 22",
+      "archimate_target_name": "Switch 2",
+      "gns3_link_id": "4ccd4bd1-b149-4d7e-9888-ed036c2e6f1e",
+      "gns3_source_node_id": "029829c4-488e-48b6-9c56-3aa6aefce1a9",
+      "gns3_target_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb"
+    },
+    {
+      "archimate_relationship_id": "id-12d141bc633f4f959647cabe0806c17a",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-566a056340a040daaee39e47360038b3",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 15",
+      "gns3_link_id": "db61f5d8-dc14-4d18-ac6b-e4b875de085f",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "0b2af75e-9f70-4309-8ee4-15fa25e0f178"
+    },
+    {
+      "archimate_relationship_id": "id-606adc762f044da2af8d96234ced6ec8",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-5fbb8376778744289f3ad1bc7be83254",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 05",
+      "gns3_link_id": "1f44128e-a76d-44bb-bfe8-03a6b160c17b",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "d0900a74-dd6e-499a-a906-3424fb99324d"
+    },
+    {
+      "archimate_relationship_id": "id-0d5629a8d6bb4650988f46cb11f4d78b",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-a7562315453149d091a24f8267786cce",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 12",
+      "gns3_link_id": "c36dc7a1-2eee-4747-9fea-22ce29959d37",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "1e2b0b4d-5eb5-4453-a9fa-5bdb007b01f5"
+    },
+    {
+      "archimate_relationship_id": "id-c58649e244b5436e8e93a9de17a16237",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-17a6b29d3d164496a62ebea46a850dd8",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 08",
+      "gns3_link_id": "c8a88aa9-d817-4243-813b-cb6dc77a84b7",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "81e969fa-6483-42f0-b3f7-e8a3d76a159b"
+    },
+    {
+      "archimate_relationship_id": "id-158f7f2d9b4a4659894b9dea048f631c",
+      "archimate_source_id": "id-b979c436d63841de94b0cf5c786fd5ef",
+      "archimate_target_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_source_name": "PC 06",
+      "archimate_target_name": "Switch 1",
+      "gns3_link_id": "338d4afd-7d24-4019-8213-0ee170c1b891",
+      "gns3_source_node_id": "55afba3a-d884-43a3-bfb5-be21fadcfb63",
+      "gns3_target_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d"
+    },
+    {
+      "archimate_relationship_id": "id-39a232a1273c468eb42dec69ad8af663",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-464ecbec9ecc40fc9eb62c4faff2e81a",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 13",
+      "gns3_link_id": "c2905aa0-3ef4-442d-89e0-ac5ff3a1fa5b",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "23c77976-c316-47ef-9913-d10762104428"
+    },
+    {
+      "archimate_relationship_id": "id-b942c3b608624273b3425f0788de902a",
+      "archimate_source_id": "id-9ff3a08f4f774f05944ed0ff3ddfc63c",
+      "archimate_target_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_source_name": "PC 02",
+      "archimate_target_name": "Switch 1",
+      "gns3_link_id": "986c53ab-1988-4f44-ac53-fd4f7e140acb",
+      "gns3_source_node_id": "64eb30c1-2773-4953-85b3-08b041508e48",
+      "gns3_target_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d"
+    },
+    {
+      "archimate_relationship_id": "id-c82a57b3d0bc42ab939db3c645afedac",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-db13067c5ab248898aeb95326e64821d",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 14",
+      "gns3_link_id": "d899dc04-c28a-4ddf-a319-b781fbbc0dd4",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "f70e3f94-880d-4de6-ae61-32e96a3ed9cc"
+    },
+    {
+      "archimate_relationship_id": "id-4b414e0938134bb5b7f5ab60e6124358",
+      "archimate_source_id": "id-98ce2814b95044649b0c8f61e848932c",
+      "archimate_target_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_source_name": "PC 03",
+      "archimate_target_name": "Switch 1",
+      "gns3_link_id": "cc11e68e-32c4-493d-a150-5f9a452a79eb",
+      "gns3_source_node_id": "a6ef24c9-9df7-4ab5-87de-8cb44ec1f939",
+      "gns3_target_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d"
+    },
+    {
+      "archimate_relationship_id": "id-7c0bca345cf848f5a05ab81b1bd211cc",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-f9245796041b44818d98839bb0feda85",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 09",
+      "gns3_link_id": "cdfd9fdc-163b-475e-b9b6-927c0d780fbb",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "42950885-02ff-42c0-8866-27ff681da157"
+    },
+    {
+      "archimate_relationship_id": "id-0f6dc6713c4c4dd4a3878a9667dbd7eb",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-ac7b2a18df364984ab62a0f8a654e316",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 10",
+      "gns3_link_id": "0931e60d-062b-4679-b079-c950754be285",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "d8a95317-f6cb-45d4-88ac-9ffbf869cbfa"
+    },
+    {
+      "archimate_relationship_id": "id-8593d9ecd37648aab98d3d9b3114b1ac",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-11d723626b794bcc9670914a67b8f1f4",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 16",
+      "gns3_link_id": "87bc8d79-e0c9-4cde-98f5-e5a56cf93582",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "1bc5e285-aede-4497-8caf-10979a1dc18c"
+    },
+    {
+      "archimate_relationship_id": "id-cff873f8193b484bae7843b3082f42cf",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-148f49ddcc0c4fa081962630b1bf30df",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 07",
+      "gns3_link_id": "7c877a55-f7b2-4354-8aee-37e83a9063f2",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "3cdfd23a-fbe0-49d2-b704-d304d6ec48c3"
+    },
+    {
+      "archimate_relationship_id": "id-845d43a57b9648538c180d1f30a746f0",
+      "archimate_source_id": "id-6f5aebc1ebfb46da8879b55f6e1db8a3",
+      "archimate_target_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_source_name": "PC 01",
+      "archimate_target_name": "Switch 1",
+      "gns3_link_id": "6eb98a0a-97a4-412e-83bc-5c57e3877e30",
+      "gns3_source_node_id": "67869e93-b3e4-43a8-a3b6-a492b6877c66",
+      "gns3_target_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d"
+    },
+    {
+      "archimate_relationship_id": "id-da4a6af65030420f9fa1db3d7b72f726",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-f6d7ff394e5b43fe89685d0cf6b1d640",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 11",
+      "gns3_link_id": "8230ab6b-b82e-4517-9704-49f31fdf01bb",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "6d88c77c-a6c6-4a83-a41b-0b5101f6ed81"
+    },
+    {
+      "archimate_relationship_id": "id-6e968522f3ea440a98f854541ac3a6c4",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-931b15b8c71249ef820f85f0e9c1a3f8",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 04",
+      "gns3_link_id": "df7ea790-c698-4703-b8bd-1b2162409468",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "845bbcf5-aea1-4e51-9326-92e6280b40a6"
+    },
+    {
+      "archimate_relationship_id": "id-165449b37c5f478dbab13990afbcd813",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-4ba60edf7d8843019c593624c64095a0",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 47",
+      "gns3_link_id": "54a3e21b-b74e-4b85-a310-c6005b829287",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "75b2f1bd-ae5b-4519-abb2-c66419884b63"
+    },
+    {
+      "archimate_relationship_id": "id-d2e7f786e06846bc9a8b421888566e13",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-23c090f2acee42b18d74e42dd51b9b7d",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 37",
+      "gns3_link_id": "0b891760-5f10-4f02-9ce7-cc01fe789dd4",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "555408c6-4108-4b1c-8763-5a5e6b5635ed"
+    },
+    {
+      "archimate_relationship_id": "id-b6798741070e4609a4f64e2ed89fd601",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-4d0ede2356014f128d485ce6ce22ad4e",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 44",
+      "gns3_link_id": "42bfff31-78c8-4c59-a7d6-cb67a8930212",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "15b593c4-74bf-4e21-9e60-9c311f16de04"
+    },
+    {
+      "archimate_relationship_id": "id-45585818db8c4fa9879a6e7af455809a",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-d41ed79b69fc48b5a0bd1c205ece30ee",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 40",
+      "gns3_link_id": "00d526d8-296f-40ec-93bd-d2ade18ff2a2",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "57afc534-fd98-4a25-abbe-c5c032d1598f"
+    },
+    {
+      "archimate_relationship_id": "id-c637ed82335647bd9f2d37e257373212",
+      "archimate_source_id": "id-697dd789c78b4d3db52def595e0c3bd3",
+      "archimate_target_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_source_name": "PC 38",
+      "archimate_target_name": "Switch 3",
+      "gns3_link_id": "b6d8b0a5-8b1b-4359-8cea-6b45df4b1eb6",
+      "gns3_source_node_id": "574bf047-0756-4f18-8c04-f29ebf4a6b42",
+      "gns3_target_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa"
+    },
+    {
+      "archimate_relationship_id": "id-7e1fda43d1ee48c6ae42561c3bff9b5a",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-c24e904ba30f4932b03cf6f069449ccf",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 45",
+      "gns3_link_id": "9ff1b100-51aa-4483-8033-6bfe1c641acf",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "60faaab6-f04a-4a05-8ed9-f451a563149d"
+    },
+    {
+      "archimate_relationship_id": "id-3b2251304e1e41bfa47ac5287ccc59c7",
+      "archimate_source_id": "id-1ee943e18a7e4ce18ed1df6dd56391c5",
+      "archimate_target_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_source_name": "PC 34",
+      "archimate_target_name": "Switch 3",
+      "gns3_link_id": "3132a1f4-e623-4d45-9685-54030330e970",
+      "gns3_source_node_id": "77cba0f4-5860-4cff-91f7-14bea702c7bb",
+      "gns3_target_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa"
+    },
+    {
+      "archimate_relationship_id": "id-ea0979735acb4f8f8793b0196e14047d",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-78b7c03ef1b1429e84d386fd318d3e1c",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 46",
+      "gns3_link_id": "30a470d5-6a20-469b-aeae-5556d6759086",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "5295e981-51d9-4a9b-9ae9-0b8e5a51051f"
+    },
+    {
+      "archimate_relationship_id": "id-ac915df8d2c44aa7b20792fc424dacf5",
+      "archimate_source_id": "id-4fdfb13643c8489b9df203a78905d1ee",
+      "archimate_target_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_source_name": "PC 35",
+      "archimate_target_name": "Switch 3",
+      "gns3_link_id": "18414995-6b3b-4e00-8c1d-6da60e58cbef",
+      "gns3_source_node_id": "ae23e5f2-3171-4c0a-9b8c-a4d36abe8fe3",
+      "gns3_target_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa"
+    },
+    {
+      "archimate_relationship_id": "id-868e175ef6d64ee6905b9326f04ab6c4",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-4d289a2591ab40eeae4cbc3626a52009",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 41",
+      "gns3_link_id": "77fb9a97-9bdd-4ec0-a5e6-0427489481d6",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "f2ddd7b1-cb62-4405-8904-74ce34eb073a"
+    },
+    {
+      "archimate_relationship_id": "id-46916fe329bd467fb34672c3985105cf",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-68b7e5d4fcce44ab8a37d64d9051a679",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 42",
+      "gns3_link_id": "e4231d3f-00b5-4160-883a-01dba647a3d4",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "9f543d89-1c35-4caf-9f19-79711beab03a"
+    },
+    {
+      "archimate_relationship_id": "id-454e82c2eeb24f2482d3c19e9a451d52",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-97f618dbe661496093409e117002f57a",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 48",
+      "gns3_link_id": "3d513ffd-e705-4a42-8842-2f9bbaa31f5a",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "6fed5d47-55b0-4eec-9c98-90c922b40d3a"
+    },
+    {
+      "archimate_relationship_id": "id-a3fe98566f084a738c5455319ee42be2",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-cee57af759cc404b931972b239d54715",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 39",
+      "gns3_link_id": "acf0438b-0694-4988-9c02-7e807a23bed8",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "8741f14e-7379-410b-9721-d132494df517"
+    },
+    {
+      "archimate_relationship_id": "id-6221976de32240a5bb240c2da47cbd08",
+      "archimate_source_id": "id-60bc90dd48434623a384c56164bd7cea",
+      "archimate_target_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_source_name": "PC 33",
+      "archimate_target_name": "Switch 3",
+      "gns3_link_id": "65092466-e2d1-46a5-a1b4-46456b3a9b98",
+      "gns3_source_node_id": "9a14ed7d-e774-4b66-88a0-c2ac24ee3dda",
+      "gns3_target_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa"
+    },
+    {
+      "archimate_relationship_id": "id-df32b908aaaf43838fc699910e229cfe",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-57efffcd697445fe8ab9c87577dad5d0",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 43",
+      "gns3_link_id": "16a9cd4f-9651-4335-98e6-2ceb64d11fd9",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "d647ea8b-f1d0-49c0-a0e6-f684cef3962f"
+    },
+    {
+      "archimate_relationship_id": "id-2f61508192514e12b1ef1d796c470b4b",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-e99654ed6a0c42da8256f96262958946",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 36",
+      "gns3_link_id": "89c72999-d241-49d1-bd55-6a1cf2a5227b",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "f7c1e15d-c332-4d54-a50a-2a9aff0e2663"
+    },
+    {
+      "archimate_relationship_id": "id-0987fcd04f5e4cbebb3aabb139d554d4",
+      "archimate_source_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_target_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_source_name": "Router",
+      "archimate_target_name": "Switch 3",
+      "gns3_link_id": "b91c2cb5-e8af-46db-9006-ae7a130ae98f",
+      "gns3_source_node_id": "67664af5-8f3e-40ff-aab3-21a54d02d10f",
+      "gns3_target_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa"
+    },
+    {
+      "archimate_relationship_id": "id-8cc41f7713f64332a377fe99f892aed1",
+      "archimate_source_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_target_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_source_name": "Router",
+      "archimate_target_name": "Switch 1",
+      "gns3_link_id": "5869c416-cee9-4527-a146-7b5a3f3b8553",
+      "gns3_source_node_id": "67664af5-8f3e-40ff-aab3-21a54d02d10f",
+      "gns3_target_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d"
+    },
+    {
+      "archimate_relationship_id": "id-a8ace8c2b03046ea90b8ba9fcc328394",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-6b0ee2443068440d850b82c1a90a3727",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 49",
+      "gns3_link_id": "847411bd-fae0-4499-8a24-066cfe9ba101",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "e53c8a93-74e5-4e54-a0b8-c6065fd503ad"
+    },
+    {
+      "archimate_relationship_id": "id-bef6f37a94c14e26bfa01d2554af1ed7",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-8cc14e6f28704f20b3bc6a3ddcc4578a",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 50",
+      "gns3_link_id": "609971e4-488d-4006-8b3d-e92b165b5073",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "b6d87ac4-2308-47d9-a9bc-56581765db57"
+    },
+    {
+      "archimate_relationship_id": "id-f613d273c2684bd999f0779b2565d4b4",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-c9d7b35de50941e785ff55e2fc988f5b",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 51",
+      "gns3_link_id": "23a32424-41a2-4f63-bb90-2d018d822db4",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "60348751-bd5f-4670-910f-a8b637be8022"
+    },
+    {
+      "archimate_relationship_id": "id-10f9d3e6c51b4852a12815b84b5a293d",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-267091ec1e3744698a43e9a60eeb5dc9",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 52",
+      "gns3_link_id": "98e0eda3-44c0-486e-8b1e-939bbeb5d88f",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "b21831fd-d18e-4ee9-aa27-0850c3df0223"
+    },
+    {
+      "archimate_relationship_id": "id-ed1b3653d62a4dac9876d6540a2c3c07",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-b99a8b3ee4614a859de09d13a104e4b4",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 53",
+      "gns3_link_id": "5a5baf99-5309-467d-9dfd-40bd315a6aa3",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "3a82cdb9-f519-4ace-a8f1-dd783290721a"
+    },
+    {
+      "archimate_relationship_id": "id-19becf976d5c4d22a85dc3e5188021cb",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-f5273e831f4f4a5886d17479640b3e1a",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 54",
+      "gns3_link_id": "02f2e8a0-dddd-4c91-aba8-e6a6337eca78",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "67f183e0-aa8b-45c9-86f4-64bb41ca2e7c"
+    },
+    {
+      "archimate_relationship_id": "id-811f5a415d774a878b50e781847ad857",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-fdbef72baeec4d8c8f6fe679ceebb2de",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 55",
+      "gns3_link_id": "70bc684c-7967-4b25-a02e-100b8e54958c",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "d7a9250f-87a4-4db0-8d43-95c0b6df7f3b"
+    },
+    {
+      "archimate_relationship_id": "id-8720fb4efe0c4e60ae63c1c614b2c4a4",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-31ed18e2620249e8b84f7a834c68a301",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 56",
+      "gns3_link_id": "3a8c5bc3-1243-462f-8d61-7a1d12aee459",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "f8f4d8e0-612b-44c4-8476-7d88ce5afc7f"
+    },
+    {
+      "archimate_relationship_id": "id-9e880083dbf5404b861458bffce23fe3",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-f48b4b766ee64056b696734b22da884b",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 57",
+      "gns3_link_id": "725648ef-e837-4d9d-beb7-d6093d245331",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "1a7b60fb-91f9-4869-8557-7d6f149e56d0"
+    },
+    {
+      "archimate_relationship_id": "id-ec021a1dedf84c22bc303d5c80957a37",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-bd99ba79a85b4ee399ccb28f5a03a7f6",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 58",
+      "gns3_link_id": "45ecbb3d-3e11-44b5-a319-173a7fa92881",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "fd387a57-e702-430b-9ff5-de28e85d7fe5"
+    },
+    {
+      "archimate_relationship_id": "id-3c1013cb89cc47738c402fcdab417f1b",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-97182e127ff04124a628b8bca52fa30a",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 59",
+      "gns3_link_id": "0424a44c-0695-493b-87b9-3efbde01dcd8",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "42ff039a-126a-48ef-aeea-8a2ea854000e"
+    },
+    {
+      "archimate_relationship_id": "id-2f0690b7eb9048c9b8ada525f5cefb23",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-84134c6224ad435396e7ad006d98a129",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 60",
+      "gns3_link_id": "cf256296-1a6f-434c-bd95-5ccfb6db096c",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "c23f4384-22d4-42b6-988f-b45479c841c1"
+    },
+    {
+      "archimate_relationship_id": "id-bf0f9bb1d5354909bc8a4840ca360b8f",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-9079507ba20340b3ad9816bfefe53472",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 61",
+      "gns3_link_id": "863ea3a9-7409-422c-b9b1-7e31ff882f83",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "43c7f147-6fd5-4929-8803-f1e1df6610c5"
+    },
+    {
+      "archimate_relationship_id": "id-45d17511d20c4f1a9f3dd40ca29d47eb",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-873d2c9736604c7892eb298bbe68b2fc",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 62",
+      "gns3_link_id": "5fcfe667-154a-4279-a1f6-9d32a4711c79",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "e900f72d-ae9e-43d1-837f-886cff9abb6d"
+    },
+    {
+      "archimate_relationship_id": "id-e6c881820b6840e899a9ae97e5f7c2d3",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-dc86956b74ae464d84e97d7c197861e3",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 63",
+      "gns3_link_id": "1ec5f235-7f7d-4dd6-9561-d968c6085a01",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "7ce071ea-3f8b-492c-8764-a4c2b58dff49"
+    },
+    {
+      "archimate_relationship_id": "id-2a527bbbeb7a4f898e82a7806c79144a",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-323642f0e55d4b2e9745625654c88f8d",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 64",
+      "gns3_link_id": "066444b2-dd34-4771-bb2d-2802ad0bac89",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "a48d0ac1-239a-4a94-b4f1-464f77cdcc32"
+    },
+    {
+      "archimate_relationship_id": "id-f2e44aafb2954352b58ca35e5675fb2b",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-999b250d242e4881b5c94e2747a49c26",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 65",
+      "gns3_link_id": "b894c806-00f4-435d-a97b-a99ffd1db31b",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "a2601009-935a-476c-aaf0-be6e77fa60e0"
+    },
+    {
+      "archimate_relationship_id": "id-53f17410d9184b73a0ed7f963a50ee16",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-cda819e402f446eb83751fc617858c53",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 66",
+      "gns3_link_id": "39f12f6b-bfaa-4bdd-8d13-853b9efd5e8a",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "26331a69-6c54-4fd3-b2b2-e816224dc137"
+    },
+    {
+      "archimate_relationship_id": "id-703429e43ed140839140dd4ad4e0fced",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-6c52f15a765f4547b76282f42ccf98fa",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 67",
+      "gns3_link_id": "371afed3-1588-4125-a474-21c795ac6117",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "ca062811-9dbf-47ad-baa9-0c5e6552997f"
+    },
+    {
+      "archimate_relationship_id": "id-9c5525efb0f94fa2a90303c73379d5b3",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-a559a2ec080f48719d0620248b951bc3",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 68",
+      "gns3_link_id": "dca4fa49-ab98-4b71-b713-bc2df7cbcd13",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "3092a3b7-bd6a-4cc2-9b4d-535eb64dcbfb"
+    },
+    {
+      "archimate_relationship_id": "id-b9dc03c783e3419b847a7c3276d42437",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-453cdd10e1884314878d7ac634015bb7",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 69",
+      "gns3_link_id": "ac07dbe9-cc05-489d-9dd5-960cccbbb604",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "8aab2be0-fd37-4f25-bc5c-52c84d569591"
+    },
+    {
+      "archimate_relationship_id": "id-420f84280e714f6f83febbe4678a5b4a",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-47e341f75196455fa51f8956b218ac2e",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 70",
+      "gns3_link_id": "f012e252-0bac-4ee8-a789-bdc53127b7dd",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "efdc4cbd-92b7-4d16-8620-c0ba53a714d2"
+    },
+    {
+      "archimate_relationship_id": "id-e4d27abf82fa4503b58f955580e94fe2",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-379199744e80411dbb4ef2661457adae",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 71",
+      "gns3_link_id": "01d80a34-f57e-409a-83a8-c06d7a0e51c3",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "abf2ccf6-f96e-4fa9-ae76-cbbd210ed6fd"
+    },
+    {
+      "archimate_relationship_id": "id-02b2874bb7f746b482e1bf194a8787bb",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-9e7b285102074c2e9dcc4504d422c7a3",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 72",
+      "gns3_link_id": "9c67f2b3-f9e3-42df-8c82-e11cff3a094f",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "214dd3a8-8e39-4bf6-be2d-51413f273b9b"
+    },
+    {
+      "archimate_relationship_id": "id-298b954916b940f48fe4add6c6a6a786",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-90ec691347ed47cf8269fb28d2b85ac6",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 73",
+      "gns3_link_id": "60453875-b928-435c-91a1-c70a07026e83",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "a707fe11-f020-4859-8089-99ab55028044"
+    },
+    {
+      "archimate_relationship_id": "id-de63b241110f4cb2a61217180f09173c",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-2703dfe764a04810b127b68d5a4cae1d",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 74",
+      "gns3_link_id": "36ab5a7b-d238-46bb-944e-0eec747d39ef",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "bfbb6ec0-9f4a-445e-b0a7-fe76a39062d2"
+    },
+    {
+      "archimate_relationship_id": "id-c89871c6268c4c39a98919a4f1deae2c",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-06fc805dec56497e8039be420f19e404",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 75",
+      "gns3_link_id": "40cbd211-5c3f-4043-a260-38951c3c780b",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "835916a8-8764-49ab-b521-4f6acfe357fe"
+    },
+    {
+      "archimate_relationship_id": "id-171804df793a4eef910ddda9acfb8198",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-4d8ce6e8344f48f79be9a5b178cb833e",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 76",
+      "gns3_link_id": "2e997084-478d-401f-91d1-1e2f51d83799",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "18af16e5-4ce5-4311-93f2-d53b7e32fd5c"
+    },
+    {
+      "archimate_relationship_id": "id-5646586e7921433f9185575ce29532c3",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-2199bf6e372549e3880074289ef495e7",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 77",
+      "gns3_link_id": "b3c705b6-8437-4ef4-942f-b837e82be6a9",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "6233969b-dd0c-411f-a1f6-72fe153b5696"
+    },
+    {
+      "archimate_relationship_id": "id-87a01200a0b044cf96a1b9ca96754b66",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-d44affd1456f43b7a59ce552ace614d6",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 78",
+      "gns3_link_id": "af1afeb5-78e1-4a82-9a23-9f1cb9c20608",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "519309f4-f3ee-4a14-a1cd-4f81f7d16c9b"
+    },
+    {
+      "archimate_relationship_id": "id-4a06ade21dfd4c9587ecf7f770b3b842",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-82083c72b16e45c2bb679cba4e57e3d1",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 79",
+      "gns3_link_id": "22d15dc9-1a03-4796-bb9f-a0a4cd88fc01",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "e25a8f62-6788-4fa1-a46e-cb4956da77f6"
+    },
+    {
+      "archimate_relationship_id": "id-5d8fd8ca3f7b44c4bff099cfabb305bd",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-f7a8d94e81cb41f887177b57bfb5cbef",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 80",
+      "gns3_link_id": "3c9436fb-c636-402f-a95b-bd0c8c93f08b",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "3cc5d1c1-dbad-4d89-a268-6dc55e5d0217"
+    },
+    {
+      "archimate_relationship_id": "id-2cd553d1f13645ecbd01d7dbab98a597",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-e6056e4799b64677a3ad1f8c07e93eec",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 81",
+      "gns3_link_id": "a6dd491f-beb4-4030-9e7f-151e8122d77a",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "160e1cf8-7587-453f-9301-605f4c0f54b3"
+    },
+    {
+      "archimate_relationship_id": "id-2334460629f14144b1d40a69e0dadd4f",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-209ac9bc1a124d2a9e5bca19d06b4fc2",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 82",
+      "gns3_link_id": "cb1cc344-45e3-41c0-b986-728ab5c8ffa6",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "16495ef9-2bbc-4e51-8c97-b3fb7ea67043"
+    },
+    {
+      "archimate_relationship_id": "id-6d4e373c3a9945518923dfe2f3c1be24",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-cacf119baf5445faa708a418a5033649",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 83",
+      "gns3_link_id": "7f11722d-4ab0-4ef8-8993-80eff0d77c1d",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "e0a9d6c4-0339-4518-baa5-72973fdb89ad"
+    },
+    {
+      "archimate_relationship_id": "id-e6e64ccf68de4e20b4b1f7b004f0e5cd",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-21bdc6d1d2544d788080996703037752",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 84",
+      "gns3_link_id": "0e4d6aae-e7e1-4df5-b48a-856a8cc392e1",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "5fc2348c-8cb3-4c5e-a6f6-024d9b3af233"
+    },
+    {
+      "archimate_relationship_id": "id-ec7bc037584d4ffc8330de71514e0162",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-cd368883c13e43f3beba4bbf09510a5e",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 85",
+      "gns3_link_id": "87f60cc8-b2a3-473b-ac82-324479605125",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "2deaf7ad-970a-4634-9221-6fe3f16c0e68"
+    },
+    {
+      "archimate_relationship_id": "id-c9cb593794664a6c9c7dfb712c9d8fb0",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-194613d654184488be1d2050ac762693",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 86",
+      "gns3_link_id": "b2e0bd14-a8b7-4e32-81a6-53f74edec43e",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "1781e1b4-0c55-4d44-82ec-6f0e99101b20"
+    },
+    {
+      "archimate_relationship_id": "id-bd64cd8d1228445abcc1af69034d224c",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-095e906177ff47349a97f521e42a363a",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 87",
+      "gns3_link_id": "745254f6-456a-4915-94cf-687211bc5f79",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "83202ea4-279b-4f5c-aa91-0eda9ac693c9"
+    },
+    {
+      "archimate_relationship_id": "id-962c655067d240d6a159311cd84af665",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-7d094be7290b4152873297fa7750b406",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 88",
+      "gns3_link_id": "8439108a-9d81-4483-9f4f-a3589536da12",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "fd57885a-26d1-4001-af0c-6e42bdf59b4c"
+    },
+    {
+      "archimate_relationship_id": "id-c4b894c6f0fb47ad88d5e7252e4cef98",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-6ed4e212acb8476795d960936e12f334",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 89",
+      "gns3_link_id": "04c9de21-7bdf-4b5c-b8b8-a8796d511078",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "539fb4c4-7d98-49a3-b555-3a9b43088804"
+    },
+    {
+      "archimate_relationship_id": "id-5a76483f7f494205866968072e8575e5",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-c31cefd5305d43d9a56d2ef60a4a41af",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 90",
+      "gns3_link_id": "31be5997-3c98-4085-803c-e8e8b5c67509",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "15c22b88-6b80-4715-a640-5953219aee44"
+    },
+    {
+      "archimate_relationship_id": "id-bc03947849794ecf83038fa14dadd7a7",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-7e578d04ed9b4611b839d2a5dc861b26",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 91",
+      "gns3_link_id": "60f223f1-a6c8-40da-8bc4-6d7df9f9c3cf",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "b95f0c28-20ac-4598-be75-9678f230b99e"
+    },
+    {
+      "archimate_relationship_id": "id-e6f370621061444a89c3ac26c2ec24ca",
+      "archimate_source_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_target_id": "id-3cd2192a9f5240b880e4a11d57ca4ddd",
+      "archimate_source_name": "Switch 2",
+      "archimate_target_name": "PC 92",
+      "gns3_link_id": "13de4e2a-e874-418a-a4f9-0cb913e9fd55",
+      "gns3_source_node_id": "5fe2e409-841b-4732-b897-f5a4b40857fb",
+      "gns3_target_node_id": "7787699b-125c-4e15-9d9d-3e80b63d9d1c"
+    },
+    {
+      "archimate_relationship_id": "id-4f504a1c0c7e43f99424d443980bee0b",
+      "archimate_source_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_target_id": "id-bf201c28fdb24f1e89d09cfa2e0b396d",
+      "archimate_source_name": "Switch 3",
+      "archimate_target_name": "PC 93",
+      "gns3_link_id": "38cd2023-3116-4a76-8a60-69aa61343cd2",
+      "gns3_source_node_id": "d5b869c5-a973-4120-9538-93b619ca2bfa",
+      "gns3_target_node_id": "a7479ff0-1414-4755-a2b9-bdcf0d9a463d"
+    },
+    {
+      "archimate_relationship_id": "id-6d3c8b95498f44d4855b1dc07eaa203f",
+      "archimate_source_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_target_id": "id-f5f7a8779f084cdf992415e39050b644",
+      "archimate_source_name": "Switch 1",
+      "archimate_target_name": "PC 94",
+      "gns3_link_id": "1732b145-3526-4286-ba89-24012422259e",
+      "gns3_source_node_id": "8d55babd-815b-4006-aba9-3a0787ddb43d",
+      "gns3_target_node_id": "a5ae2f94-12ec-4856-a590-5b94f7f159ac"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "source_xml": "JSS_V3_XML_Models/JSS_V3_10_nodes.xml",
+  "project_id": "4f8676c5-b5fb-41f0-93de-6648c529c4a2",
+  "project_name": "JSS_V3_10_20261122_232855",
+  "generated_at": "2026-11-22T23:28:59.932382+02:00",
+  "nodes": [
+    {
+      "archimate_element_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_name": "Router",
+      "gns3_node_id": "e1474223-7c80-4fa3-ba48-42cf91d0e37f",
+      "gns3_name": "Router",
+      "gns3_node_type": "dynamips"
+    },
+    {
+      "archimate_element_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_name": "Switch 2",
+      "gns3_node_id": "b9ee9931-60a1-4668-845f-7d4a6894b8c0",
+      "gns3_name": "Switch2",
+      "gns3_node_type": "ethernet_switch"
+    },
+    {
+      "archimate_element_id": "id-749327f59e504f8e8e7a302d43bf580e",
+      "archimate_name": "PC 17",
+      "gns3_node_id": "fc9d80f0-3de1-4e76-a80c-dcf4f8b16f8b",
+      "gns3_name": "PC17",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-c3e0076cf9974981ac7310bc18d7b5cd",
+      "archimate_name": "NAT / Cloud",
+      "gns3_node_id": "83604e49-e7ec-48ae-ac5d-dd5c83b29f03",
+      "gns3_name": "NAT/Cloud",
+      "gns3_node_type": "nat"
+    },
+    {
+      "archimate_element_id": "id-bfa3d573a29b4a11a4899b1daf32e146",
+      "archimate_name": "Firewall (pfSense)",
+      "gns3_node_id": "d04ab2fe-1196-4bb1-9d17-e8a666939e66",
+      "gns3_name": "Firewall(pfSense)",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-9ff3a08f4f774f05944ed0ff3ddfc63c",
+      "archimate_name": "PC 02",
+      "gns3_node_id": "57f142c6-d37d-4363-bf91-57d188b05383",
+      "gns3_name": "PC02",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-6f5aebc1ebfb46da8879b55f6e1db8a3",
+      "archimate_name": "PC 01",
+      "gns3_node_id": "edfe56c9-7c18-45b5-a455-c6d20d6b63ba",
+      "gns3_name": "PC01",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_name": "Switch 1",
+      "gns3_node_id": "8da358bb-c32d-4999-8e54-273b3e0526b2",
+      "gns3_name": "Switch1",
+      "gns3_node_type": "ethernet_switch"
+    },
+    {
+      "archimate_element_id": "id-60bc90dd48434623a384c56164bd7cea",
+      "archimate_name": "PC 33",
+      "gns3_node_id": "81ac2e75-3068-4e86-af16-efe2abea2dca",
+      "gns3_name": "PC33",
+      "gns3_node_type": "qemu"
+    },
+    {
+      "archimate_element_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_name": "Switch 3",
+      "gns3_node_id": "e1122e69-4917-4d40-9e8d-025dbe67f4ad",
+      "gns3_name": "Switch3",
+      "gns3_node_type": "ethernet_switch"
+    }
+  ],
+  "links": [
+    {
+      "archimate_relationship_id": "id-5cf47953c8df441eb1b4566c7c7732e2",
+      "archimate_source_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_target_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_source_name": "Router",
+      "archimate_target_name": "Switch 2",
+      "gns3_link_id": "4fa505b1-b5a2-4fd7-89f3-d6faa3b5deb6",
+      "gns3_source_node_id": "e1474223-7c80-4fa3-ba48-42cf91d0e37f",
+      "gns3_target_node_id": "b9ee9931-60a1-4668-845f-7d4a6894b8c0"
+    },
+    {
+      "archimate_relationship_id": "id-2928ada901504bb3bf074decc1d28b6d",
+      "archimate_source_id": "id-c3e0076cf9974981ac7310bc18d7b5cd",
+      "archimate_target_id": "id-bfa3d573a29b4a11a4899b1daf32e146",
+      "archimate_source_name": "NAT / Cloud",
+      "archimate_target_name": "Firewall (pfSense)",
+      "gns3_link_id": "4a0c1174-7863-4489-a633-090de3cdfd12",
+      "gns3_source_node_id": "83604e49-e7ec-48ae-ac5d-dd5c83b29f03",
+      "gns3_target_node_id": "d04ab2fe-1196-4bb1-9d17-e8a666939e66"
+    },
+    {
+      "archimate_relationship_id": "id-6b16bcd02a6a4db0b9edcf9724266870",
+      "archimate_source_id": "id-bfa3d573a29b4a11a4899b1daf32e146",
+      "archimate_target_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_source_name": "Firewall (pfSense)",
+      "archimate_target_name": "Router",
+      "gns3_link_id": "5fbd4949-611b-4bb4-b6dc-849802560d86",
+      "gns3_source_node_id": "d04ab2fe-1196-4bb1-9d17-e8a666939e66",
+      "gns3_target_node_id": "e1474223-7c80-4fa3-ba48-42cf91d0e37f"
+    },
+    {
+      "archimate_relationship_id": "id-c31d904496804380b78617c316d0b2f4",
+      "archimate_source_id": "id-749327f59e504f8e8e7a302d43bf580e",
+      "archimate_target_id": "id-b16dbc552ff1478885b59fb1d58723ef",
+      "archimate_source_name": "PC 17",
+      "archimate_target_name": "Switch 2",
+      "gns3_link_id": "d3dc9a0c-654c-437b-9360-b05e5537ae09",
+      "gns3_source_node_id": "fc9d80f0-3de1-4e76-a80c-dcf4f8b16f8b",
+      "gns3_target_node_id": "b9ee9931-60a1-4668-845f-7d4a6894b8c0"
+    },
+    {
+      "archimate_relationship_id": "id-b942c3b608624273b3425f0788de902a",
+      "archimate_source_id": "id-9ff3a08f4f774f05944ed0ff3ddfc63c",
+      "archimate_target_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_source_name": "PC 02",
+      "archimate_target_name": "Switch 1",
+      "gns3_link_id": "d60d95b2-815c-4592-8d3c-c6e1b5c3c608",
+      "gns3_source_node_id": "57f142c6-d37d-4363-bf91-57d188b05383",
+      "gns3_target_node_id": "8da358bb-c32d-4999-8e54-273b3e0526b2"
+    },
+    {
+      "archimate_relationship_id": "id-845d43a57b9648538c180d1f30a746f0",
+      "archimate_source_id": "id-6f5aebc1ebfb46da8879b55f6e1db8a3",
+      "archimate_target_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_source_name": "PC 01",
+      "archimate_target_name": "Switch 1",
+      "gns3_link_id": "9dcffaa2-8f47-4f6b-b768-21faa6985cdd",
+      "gns3_source_node_id": "edfe56c9-7c18-45b5-a455-c6d20d6b63ba",
+      "gns3_target_node_id": "8da358bb-c32d-4999-8e54-273b3e0526b2"
+    },
+    {
+      "archimate_relationship_id": "id-6221976de32240a5bb240c2da47cbd08",
+      "archimate_source_id": "id-60bc90dd48434623a384c56164bd7cea",
+      "archimate_target_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_source_name": "PC 33",
+      "archimate_target_name": "Switch 3",
+      "gns3_link_id": "5ced5b5d-63f5-463b-aabe-531d1f9e55b7",
+      "gns3_source_node_id": "81ac2e75-3068-4e86-af16-efe2abea2dca",
+      "gns3_target_node_id": "e1122e69-4917-4d40-9e8d-025dbe67f4ad"
+    },
+    {
+      "archimate_relationship_id": "id-0987fcd04f5e4cbebb3aabb139d554d4",
+      "archimate_source_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_target_id": "id-cbd592d7845d4f4dba6db2addf5bf437",
+      "archimate_source_name": "Router",
+      "archimate_target_name": "Switch 3",
+      "gns3_link_id": "83c923d3-c7f7-41a9-8209-b0e684d102eb",
+      "gns3_source_node_id": "e1474223-7c80-4fa3-ba48-42cf91d0e37f",
+      "gns3_target_node_id": "e1122e69-4917-4d40-9e8d-025dbe67f4ad"
+    },
+    {
+      "archimate_relationship_id": "id-8cc41f7713f64332a377fe99f892aed1",
+      "archimate_source_id": "id-44d04787e65b41dfb9eb0d9b8f61736d",
+      "archimate_target_id": "id-bb0d0f4032b74291ade9e7590cbf004c",
+      "archimate_source_name": "Router",
+      "archimate_target_name": "Switch 1",
+      "gns3_link_id": "8228e094-dc3c-4a77-95d3-660412ff3bfb",
+      "gns3_source_node_id": "e1474223-7c80-4fa3-ba48-42cf91d0e37f",
+      "gns3_target_node_id": "8da358bb-c32d-4999-8e54-273b3e0526b2"
+    }
+  ]
+}

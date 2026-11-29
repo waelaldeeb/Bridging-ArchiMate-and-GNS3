@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "run_label": null,
+  "timestamp": "2026-11-24T21:15:36.146120+02:00",
+  "source_xml": "JSS_V3_XML_Models/JSS_V3_54_nodes.xml",
+  "gns3_url": "http://localhost:3080",
+  "project_name": "JSS_V3_54_20261124_210948",
+  "expected_nodes": 54,
+  "expected_links": 53,
+  "timings_seconds": {
+    "xml_parse_s": 0.109261,
+    "template_preflight_s": 2.041879,
+    "project_creation_s": 2.051507,
+    "node_creation_s": 117.663244,
+    "link_creation_s": 225.97792,
+    "created_nodes": 54,
+    "created_links": 53,
+    "traceability_export_s": 0.003796,
+    "generation_complete": true,
+    "deployment_s": 349.761334,
+    "total_s": 351.917089
+  },
+  "timing_scope": "XML reading, parsing, template preflight, project/node/link creation and traceability export; not device boot or configuration",
+  "note": "Topology and mapping fidelity require independent verification of the saved GNS3 project and traceability JSON"
+}

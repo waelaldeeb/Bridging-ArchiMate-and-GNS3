@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "run_label": null,
+  "timestamp": "2026-11-22T22:36:22.681120+02:00",
+  "source_xml": "models/A2G-52 nodes.xml",
+  "gns3_url": "http://localhost:3080",
+  "project_name": "JSS_V3_54_Test_20261122_223036",
+  "expected_nodes": 54,
+  "expected_links": 53,
+  "timings_seconds": {
+    "xml_parse_s": 0.015978,
+    "template_preflight_s": 2.097421,
+    "project_creation_s": 2.062936,
+    "node_creation_s": 116.249038,
+    "link_creation_s": 225.96535,
+    "created_nodes": 54,
+    "created_links": 53,
+    "traceability_export_s": 0.004827,
+    "generation_complete": true,
+    "deployment_s": 348.384593,
+    "total_s": 350.507674
+  },
+  "timing_scope": "XML reading, parsing, template preflight, project/node/link creation and traceability export; not device boot or configuration",
+  "note": "Topology and mapping fidelity require independent verification of the saved GNS3 project and traceability JSON"
+}
