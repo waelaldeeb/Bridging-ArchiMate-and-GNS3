@@ -41,6 +41,64 @@ Additional negative-input tests examine invalid connectivity endpoints, insuffic
 - Python packages: `requests`, `gns3fy`, and `pydantic<2`
 - Appropriate GNS3 device templates and VM images for full topology generation
 
+## Experimental Environment
+
+The V3 topology-generation experiments were conducted using the following hardware and software environment.
+
+### Hardware and Operating System
+
+| Component | Specification |
+|---|---|
+| Operating system | Microsoft Windows 11 Home, version 10.0.26200 |
+| Processor | Intel Core i7-10750H @ 2.60 GHz |
+| CPU | 6 physical cores, 12 logical processors |
+| Installed memory | 23.78 GiB (approximately 24 GB) |
+
+### Software Environment
+
+| Software | Version |
+|---|---|
+| GNS3 GUI | 2.2.61 |
+| GNS3 local server | 2.2.61 |
+| Python | 3.13.5 |
+| requests | 2.32.4 |
+| gns3fy | 0.8.0 |
+| pydantic | 1.10.24 |
+
+The GNS3 REST API was accessed through `http://localhost:3080`. The experimental measurements were performed with network devices stopped, measuring topology construction rather than virtual-machine execution or network traffic.
+
+### Network Device Templates
+
+The evaluated configurations used the following GNS3 components:
+
+- One NAT node.
+- One pfSense 2.7.2 firewall (QEMU).
+- One Cisco c3725 router (Dynamips).
+- Three built-in Ethernet switches.
+- Three Windows 10 client nodes (QEMU).
+- A varying number of TinyCore Linux client nodes (QEMU).
+
+| Network Nodes | Windows 10 Clients | TinyCore Linux Clients | Total Physical Links |
+|---|---|---|---|
+| 10 | 3 | 1 | 9 |
+| 25 | 3 | 16 | 24 |
+| 54 | 3 | 45 | 53 |
+| 100 | 3 | 91 | 99 |
+| 150 | 3 | 141 | 149 |
+
+The 100- and 150-node models used increased switch-port capacities to accommodate the larger number of client connections.
+
+### Experimental Conditions
+
+Each topology was generated five times using the same transformation pipeline. Individual runs created separate timestamped GNS3 projects and exported timing and structural traceability records.
+
+The reported generation time includes XML processing, template verification, GNS3 project creation, node instantiation, physical-link creation, and report export.
+
+Device startup, operating-system installation, IP addressing, routing configuration, firewall-policy enforcement, and cybersecurity scenario execution were excluded from the timing measurements.
+
+The virtual-machine images are not included in this repository. Reproducing the experiment requires compatible GNS3 device templates and locally available images. Template identifiers can vary between GNS3 installations, so their compatibility and mapping must be checked before execution.
+
+The measurements characterize the tested software and hardware environment and should not be interpreted as general performance guarantees across other systems.
 ## Reproducibility
 
 The transformation implementation, input models, generated project definitions, validation scripts, and experimental results are organized into separate directories.
@@ -100,6 +158,9 @@ The verifier checks:
 - Missing or unexpected nodes and links.
 - Duplicate interface allocations and device-port capacity.
 
+The 25 generated GNS3 project definitions are provided in `JSS_V3_GNS3_Projects.zip`, located in the repository root. Extract this archive into the repository root before running structural verification. The extracted `gns3_projects/` directory contains the timestamped GNS3 project definitions corresponding to the published timing and traceability reports.
+
+Select the project associated with the desired experiment and provide its `.gns3` file path to the independent verification script.
 The verification script is located at `validation/independent_topology_verifier.py`.
 
 For example, to verify a generated 54-node project, run:
