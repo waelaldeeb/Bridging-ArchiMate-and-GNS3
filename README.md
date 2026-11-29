@@ -107,6 +107,20 @@ Topology generation requires a running GNS3 environment with compatible template
 
 The reported fidelity concerns network nodes and physical links. Automatic configuration of IP addresses, routing policies, and firewall rules is outside the implementation scope.
 
+### Independent Reproduction Check
+
+The publicly available V3 transformation script, 54-node ArchiMate XML model, independent verification script, and archived GNS3 project definition were downloaded from this GitHub repository and evaluated in a newly created Python virtual environment.
+
+The environment was installed using the pinned dependencies in `requirements.txt`. Dependency verification using `pip check` reported no broken requirements.
+
+The downloaded transformation script successfully completed offline validation of the 54-node source model, identifying 54 GNS3-relevant nodes and 53 physical connectivity relationships.
+
+The independent verifier was subsequently executed against the downloaded ArchiMate XML and the corresponding `.gns3` project definition extracted from `JSS_V3_GNS3_Projects.zip`.
+
+The verification returned `PASS`, confirming 54 generated nodes and 53 physical links, with no missing or unexpected structural components or duplicate interface allocations.
+
+These checks demonstrate reproducibility of offline source-model validation and structural verification using the published artifacts. They do not constitute an independent live GNS3 deployment or validation of device-level security behavior.
+
 ## Research Scope
 
 The principal contribution is architecture-driven network-topology transformation with verifiable source-to-target structural correspondence. Cybersecurity scenarios illustrate the use of the resulting emulation environment but do not imply automatic security-policy enforcement or validation.
