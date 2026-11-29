@@ -197,7 +197,10 @@ These checks assess structural correspondence between the source model and gener
 python validation/test_a2g_negative_inputs.py
 ```
 
-The tests cover nonexistent relationship endpoints, insufficient switch-port capacity, and unavailable device templates.
+The negative-input regression tests use `src/A2G_52_validated.py` and `models/A2G-52 nodes.xml`. They verify acceptance of the valid 54-node baseline and rejection of three invalid conditions: nonexistent relationship endpoints, insufficient switch-port capacity, and unavailable GNS3 templates. The template inventory is mocked; no live GNS3 deployment is performed.
+
+All four checks passed using the published repository files in an isolated Python environment. These tests exercise the earlier validated transformation implementation and should not be interpreted as direct negative-input test coverage of `A2G_V3.py`. The V3 implementation was evaluated separately through offline validation and the 25-run structural verification study.
+
 ### 5. Review the experimental results
 
 The `results/` directory contains machine-readable evidence supporting the experimental evaluation, including the following types of reports:
