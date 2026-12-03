@@ -247,3 +247,46 @@ An earlier implementation, `src/A2G_52_Traceability.py`, introduced source-to-ta
 The associated traceability report, `results/A2G_AutoGen_20261029_065105_traceability.json`, contains 54 node mappings and 53 physical-link mappings. It was generated on 29 October 2026 and belongs to a separate GNS3 project instance from the previously published structural-verification report.
 
 These earlier artifacts are retained as historical implementation evidence and are separate from the V3 multi-size evaluation.
+
+## Experimental Evaluation
+
+The ArchiMate-to-GNS3 transformation framework was evaluated through controlled topology-construction experiments and independent structural verification.
+
+### Automated Topology Generation
+
+Five network configurations containing 10, 25, 54, 100, and 150 nodes were evaluated, with five automated runs per configuration (25 runs in total).
+
+| Nodes | Physical Links | Mean Time (s) | Sample SD (s) | Verification |
+|---|---|---|---|---|
+| 10 | 9 | 75.15 | 0.51 | 5/5 PASS |
+| 25 | 24 | 166.86 | 2.15 | 5/5 PASS |
+| 54 | 53 | 350.96 | 1.48 | 5/5 PASS |
+| 100 | 99 | 651.64 | 12.88 | 5/5 PASS |
+| 150 | 149 | 998.26 | 20.15 | 5/5 PASS |
+
+The verification checks examined node identities, physical-link correspondence, and interface allocation.
+
+### Manual Versus Automated Topology Construction
+
+Two network configurations were used to compare manual construction with automated topology generation.
+
+| Network Size | Manual Mean (s) | Automated Mean (s) | Time Reduction |
+|---|---|---|---|
+| 7 nodes | 120.00 | 53.20 | 55.7% |
+| 54 nodes | 817.00 | 350.96 | 57.04% |
+
+Each comparison used five runs per method.
+
+The 54-node manual experiment comprised five separately constructed GNS3 projects (0a–0e), each containing 54 nodes and 53 physical links. The saved topology definitions were checked for structural completeness.
+
+**Manual experiment files:** [results/manual_54_nodes/](results/manual_54_nodes/)
+
+This directory contains the five manual GNS3 project definitions, recorded timings, experimental protocol, and structural verification results.
+
+### Scope and Reproducibility
+
+The transformation pipeline automates GNS3 project creation, network-node instantiation, and physical-link generation from eligible ArchiMate elements and relationships. Device startup, operating-system installation, IP addressing, routing configuration, firewall-policy deployment, and cybersecurity testing are outside the measured topology-generation process.
+
+The manual and automated 54-node experiments used different pfSense GNS3 templates. This difference and its potential effect on comparability are documented in the manual experiment protocol.
+
+The reported performance measurements characterize the evaluated laboratory environment and topology configurations; they should not be interpreted as general performance guarantees.
