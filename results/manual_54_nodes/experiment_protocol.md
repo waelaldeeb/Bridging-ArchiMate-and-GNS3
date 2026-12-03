@@ -36,3 +36,6 @@ Reduction in mean construction time: 57.04%.
 The five GNS3 project definition files are included in this directory. Their structural properties have been checked for expected node and physical-link counts, device composition, and interface allocation. Saved project files support topology inspection but do not independently verify stopwatch measurements or the manual actions performed.
 
 The comparison uses one researcher and a related network architecture under controlled laboratory conditions; results should not be generalized to arbitrary network sizes or device configurations.
+## pfSense Template Difference
+
+The automated and manual 54-node experiments used different GNS3 pfSense templates. The automated workflow used the `pfSense 2.7.2` template with the `pfSense272-Golden.qcow2` disk image and two network adapters. The manual workflow used `pfSense 2.7.2 old`, configured with `empty20G.qcow2`, the `pfSense-CE-2.7.2-RELEASE-amd64.iso` installation image, and six network adapters. Both templates used one virtual CPU, 2048 MB of memory, and e1000 network adapters. Device startup and configuration were excluded from the timing measurements. Nevertheless, the template differences may influence GNS3 node-instantiation overhead and limit strict equivalence between the manual and automated workflows.
