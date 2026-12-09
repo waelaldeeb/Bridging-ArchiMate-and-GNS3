@@ -32,6 +32,11 @@ The measured mean topology-generation times were 75.15 s, 166.86 s, 350.96 s, 65
 The evaluation concerns automated topology generation and structural correspondence. It does not establish automatic device configuration, security-policy enforcement, or general scalability across arbitrary network architectures.
 
 Additional negative-input tests examine invalid connectivity endpoints, insufficient switch-port capacity, and unavailable GNS3 templates.
+### Additional experimental records
+
+The `results/` directory retains two additional 150-node timing records (`20261125_114331` and `20261125_234832`) for transparency. Both record completed topology generation, but independent structural-verification reports and archived GNS3 project definitions are unavailable for these executions. Therefore, the manuscript reports the five 150-node runs for which both forms of verification evidence are available. The mean time across all seven timing records is 991.30 s, compared with 998.26 s for the five independently verified runs. The absence of verification artifacts does not demonstrate that the additional topologies were incorrect.
+
+The preliminary run `JSS_V3_54_Test_20261122_223036` uses `models/A2G-52 nodes.xml` and is excluded from the final five-run 54-node V3 evaluation. Its timing and traceability records are retained as preliminary experimental artifacts.
 
 ## Requirements
 
