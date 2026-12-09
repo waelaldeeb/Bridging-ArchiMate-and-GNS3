@@ -1,8 +1,8 @@
 {
   "result": "PASS",
   "scope": "Structural source-to-target comparison, not runtime configuration or traceability JSON validation",
-  "source_file": "/mnt/data/A2G-52 nodes(8).xml",
-  "gns3_file": "/mnt/data/A2G_AutoGen_20260928_005801(1).gns3",
+"source_file": "A2G-52 nodes(8).xml",
+"gns3_file": "A2G_AutoGen_20260928_005801(1).gns3",
   "gns3_project_name": "A2G_AutoGen_20260928_005801",
   "expected_nodes": 54,
   "generated_nodes": 54,
