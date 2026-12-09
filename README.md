@@ -15,7 +15,6 @@ The implementation also supports source-to-target structural traceability and va
 - `gns3/` — Generated GNS3 project definitions.
 - `validation/` — Independent structural verification and negative-input tests.
 - `results/` — Machine-readable verification and test results.
-- `archive/` — Earlier implementation artifacts.
 
 ## Experimental Evaluation
 
