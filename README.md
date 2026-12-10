@@ -1,5 +1,5 @@
 # Bridging ArchiMate and GNS3
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24802834.svg)](https://doi.org/10.5281/zenodo.24802834)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25014761.svg)](https://doi.org/10.5281/zenodo.25014761)
 ## Overview
 
 This repository contains the implementation and supporting experimental artifacts for a graph-based, model-driven transformation framework that converts ArchiMate enterprise architecture models into GNS3 network emulation topologies.
@@ -18,11 +18,13 @@ The implementation also supports source-to-target structural traceability and va
 
 ## Experimental Evaluation
 
-The experimental evaluation comprises two complementary activities.
+The experimental evaluation comprises three complementary activities.
 
-The first is a seven-node reference case study used to compare manual and automated topology-construction time and to support predefined cybersecurity validation scenarios.
+The first is a seven-node reference case study used to illustrate architecture-informed cybersecurity experimentation following separate device startup and configuration.
 
-The second is a multi-size automated topology-generation experiment involving five ArchiMate XML models containing 10, 25, 54, 100, and 150 network nodes, with 9, 24, 53, 99, and 149 physical connectivity relationships, respectively. Five generation runs were performed for each configuration, producing 25 independent GNS3 projects.
+The second is a manual-versus-automated topology-construction comparison using a 54-node network containing 53 physical links. Five independently constructed manual GNS3 projects were compared with five automated generation runs. The mean construction time decreased from 817.00 s to 350.96 s, corresponding to a 57.04% reduction.
+
+The third is a multi-size automated topology-generation experiment involving five ArchiMate XML models containing 10, 25, 54, 100, and 150 network nodes, with 9, 24, 53, 99, and 149 physical connectivity relationships, respectively. Five generation runs were performed for each configuration, producing 25 independent GNS3 projects. The five automated 54-node measurements were reused in the manual-versus-automated comparison.
 
 Each execution generated timing and source-to-target traceability records. An independent verification procedure compared each generated GNS3 project with its originating ArchiMate model, examining node identities, physical-link correspondence, and interface allocation. All 25 projects passed structural verification.
 
@@ -30,7 +32,7 @@ The measured mean topology-generation times were 75.15 s, 166.86 s, 350.96 s, 65
 
 The evaluation concerns automated topology generation and structural correspondence. It does not establish automatic device configuration, security-policy enforcement, or general scalability across arbitrary network architectures.
 
-Additional negative-input tests examine invalid connectivity endpoints, insufficient switch-port capacity, and unavailable GNS3 templates.
+Additional negative-input regression tests using the V3 transformation pipeline examine invalid connectivity endpoints, insufficient switch-port capacity, and unavailable GNS3 templates.
 ### Additional experimental records
 
 The `results/` directory retains two additional 150-node timing records (`20261125_114331` and `20261125_234832`) for transparency. Both record completed topology generation, but independent structural-verification reports and archived GNS3 project definitions are unavailable for these executions. Therefore, the manuscript reports the five 150-node runs for which both forms of verification evidence are available. The mean time across all seven timing records is 991.30 s, compared with 998.26 s for the five independently verified runs. The absence of verification artifacts does not demonstrate that the additional topologies were incorrect.
@@ -195,15 +197,31 @@ The same procedure can be applied to all five network configurations. The experi
 
 These checks assess structural correspondence between the source model and generated topology. They do not verify IP addressing, routing configuration, firewall-policy enforcement, or cybersecurity behavior.
 
-### 4. Execute negative-input tests
+### 4. Negative-input regression tests
 
-```bash
-python validation/test_a2g_negative_inputs.py
-```
+Three negative-input regression tests were conducted using
+the current V3 transformation implementation
+(`src/A2G_V3.py`).
 
-The negative-input regression tests use `src/A2G_52_validated.py` and `models/A2G-52 nodes.xml`. They verify acceptance of the valid 54-node baseline and rejection of three invalid conditions: nonexistent relationship endpoints, insufficient switch-port capacity, and unavailable GNS3 templates. The template inventory is mocked; no live GNS3 deployment is performed.
+| Test | Invalid condition | Expected error | Exit code |
+|---|---|---|---|
+| NEG01 | Invalid relationship endpoint | INVALID_ENDPOINT | 6 |
+| NEG02 | Insufficient switch-port capacity | INSUFFICIENT_PORTS | 6 |
+| NEG03 | Unavailable GNS3 template | Template-resolution error | 4 |
 
-All four checks passed using the published repository files in an isolated Python environment. These tests exercise the earlier validated transformation implementation and should not be interpreted as direct negative-input test coverage of `A2G_V3.py`. The V3 implementation was evaluated separately through offline validation and the 25-run structural verification study.
+All three tests produced the expected rejection outcomes
+before GNS3 project creation.
+
+The corresponding XML test models and execution logs
+are provided in the `validation/` directory.
+
+Earlier regression tests using `src/A2G_52_validated.py`
+are retained as historical implementation evidence and
+are distinct from the current V3 regression tests.
+
+These tests evaluate input validation and failure handling
+for selected invalid conditions. They do not establish
+correctness for all possible malformed source models.
 
 ### 5. Review the experimental results
 
@@ -272,20 +290,26 @@ The verification checks examined node identities, physical-link correspondence, 
 
 ### Manual Versus Automated Topology Construction
 
-Two network configurations were used to compare manual construction with automated topology generation.
+The 54-node network configuration was used to compare manual construction with automated topology generation.
 
 | Network Size | Manual Mean (s) | Automated Mean (s) | Time Reduction |
 |---|---|---|---|
-| 7 nodes | 120.00 | 53.20 | 55.7% |
 | 54 nodes | 817.00 | 350.96 | 57.04% |
 
-Each comparison used five runs per method.
+The comparison used five runs per method.
+
+The manual construction time was 817.00 ± 37.26 s, while the automated generation time was 350.96 ± 1.48 s (mean ± sample standard deviation).
+
+The automated workflow achieved a speedup factor of approximately 2.33 under the evaluated conditions.
 
 The 54-node manual experiment comprised five separately constructed GNS3 projects (0a–0e), each containing 54 nodes and 53 physical links. The saved topology definitions were checked for structural completeness.
+
+The five automated measurements correspond to the 54-node configuration of the multi-size evaluation.
 
 **Manual experiment files:** [results/manual_54_nodes/](results/manual_54_nodes/)
 
 This directory contains the five manual GNS3 project definitions, recorded timings, experimental protocol, and structural verification results.
+
 
 ### Scope and Reproducibility
 
