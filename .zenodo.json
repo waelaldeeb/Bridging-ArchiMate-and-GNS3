@@ -1,0 +1,34 @@
+{
+  "creators": [
+    {
+      "name": "Al Deeb, Wael",
+      "orcid": "0009-0005-3737-1934",
+      "affiliation": "Univ Brest, Lab-STICC, UMR CNRS 6285, Brest, France; Institut Catholique d’Arts et Métiers (ICAM), School of Engineering, Toulouse, France; Research and Development Department, Smartsoft, Jdeideh, Lebanon"
+    },
+    {
+      "name": "Moussa, Jad",
+      "affiliation": "Univ Brest, Lab-STICC, UMR CNRS 6285, Brest, France; Institut Catholique d’Arts et Métiers (ICAM), School of Engineering, Toulouse, France; Research and Development Department, Smartsoft, Jdeideh, Lebanon"
+    },
+    {
+      "name": "Aoun, Charbel Geryes",
+      "affiliation": "Institut Catholique d’Arts et Métiers (ICAM), School of Engineering, Toulouse, France; College of Business Administration, American University of the Middle East, Egaila, Kuwait; École Nationale Supérieure de Techniques Avancées (ENSTA), Brest, France"
+    },
+    {
+      "name": "Nana, Laurent",
+      "affiliation": "Univ Brest, Lab-STICC, UMR CNRS 6285, Brest, France"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "ArchiMate",
+    "GNS3",
+    "Enterprise Architecture",
+    "Model-Driven Engineering",
+    "Graph-Based Transformation",
+    "Network Emulation",
+    "Structural Traceability",
+    "Cybersecurity"
+  ]
+}
