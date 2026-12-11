@@ -1,5 +1,5 @@
 # Bridging ArchiMate and GNS3
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25014761.svg)](https://doi.org/10.5281/zenodo.25014761)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25089584.svg)](https://doi.org/10.5281/zenodo.25089584)
 ## Overview
 
 This repository contains the implementation and supporting experimental artifacts for a graph-based, model-driven transformation framework that converts ArchiMate enterprise architecture models into GNS3 network emulation topologies.
