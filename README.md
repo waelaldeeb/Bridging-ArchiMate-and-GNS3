@@ -16,6 +16,20 @@ The implementation also supports source-to-target structural traceability and va
 - `validation/` — Independent structural verification and negative-input tests.
 - `results/` — Machine-readable verification and test results.
 
+### Historical Implementation Artifacts
+
+The repository retains selected artifacts from earlier stages of the framework development for historical reference:
+
+- `gns3/` — Earlier GNS3 project definitions generated in September and October 2026.
+- `src/A2G_52_validated.py` — Earlier transformation implementation with source-model validation.
+- `src/A2G_52_Traceability.py` — Earlier implementation of structural traceability.
+
+These historical artifacts are not used in the experimental evaluation reported in the current manuscript.
+
+The reported experiments use the V3 transformation pipeline (`src/A2G_V3.py`), the corresponding JSS V3 ArchiMate models, and the associated experimental and verification records.
+
+The official V3 negative-input regression tests are documented through the NEG01–NEG03 XML models and their corresponding execution logs in the `validation/` directory.
+
 ## Experimental Evaluation
 
 The experimental evaluation comprises three complementary activities.
