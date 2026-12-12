@@ -332,3 +332,15 @@ The transformation pipeline automates GNS3 project creation, network-node instan
 The manual and automated 54-node experiments used different pfSense GNS3 templates. This difference and its potential effect on comparability are documented in the manual experiment protocol.
 
 The reported performance measurements characterize the evaluated laboratory environment and topology configurations; they should not be interpreted as general performance guarantees.
+
+## Supplementary Cybersecurity Architecture Views
+
+Additional ArchiMate views supporting the cybersecurity case study are available in the [supplementary cybersecurity architecture documentation](docs/cybersecurity_views/).
+
+The supplementary material includes:
+
+- Traceability View
+- Distributed Security Zones
+- Cybersecurity Pattern Library
+
+These views complement Section 5.4 of the revised JSS manuscript and provide additional architectural context for cybersecurity scenario preparation and interpretation. They are not part of the automated structural transformation or quantitative performance evaluation.
